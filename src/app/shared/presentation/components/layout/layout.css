@@ -1,6 +1,12 @@
 
-.container-all{
+.container-all {
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
 }
 .app-background {
   position: fixed;
@@ -15,10 +21,6 @@
   background-color: transparent;
 }
 .footer{
-  position:relative ;
-  left:0px;
-  bottom:3%;
-  height:30px;
   width:100%;
 }
 

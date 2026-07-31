@@ -1,0 +1,34 @@
+
+
+.container-with-spacing{
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  height: 100vh;           /* Takes up 100% of the viewport height */
+  margin: 0;
+}
+
+.not-found-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.error-message{
+  text-align: center;
+}
+
+.action-button{
+  width: auto;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background-color: #C14433;
+  border-radius: 5px;
+  border: white solid 2px;
+  color: white;
+  padding: 10px 30px;
+  font-size: 16px;
+  cursor: pointer;
+
+}
