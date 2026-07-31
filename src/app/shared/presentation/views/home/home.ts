@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
 import {TranslatePipe} from '@ngx-translate/core';
-import {MatButton} from '@angular/material/button';
 
 @Component({
   selector: 'app-home',
-  imports: [TranslatePipe, MatButton],
+  imports: [TranslatePipe],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
