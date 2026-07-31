@@ -1,0 +1,132 @@
+
+.container-all {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+}
+.app-background {
+  position: fixed;
+  left: 0;
+  bottom: -500px;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+  pointer-events: none;
+}
+.main-toolbar{
+  background-color: transparent;
+}
+.footer{
+  width:100%;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: #7CBAD5;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 10;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar h3 {
+  color: #090909;
+  text-align: center;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+  margin-bottom: 50px;
+}
+
+/* Botones del menú */
+.sidebar a {
+  display: block;
+  width: 70%;
+
+  margin: 12px auto;
+  padding: 7px  10px;
+
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background: #3895BC;
+  border: 7px solid #fff;
+
+  box-shadow: 0 6px 0 rgba(0,0,0,.15);
+
+  font-size: clamp(14px, 5vw, 20px);
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  transition: transform .1s,
+  background-color .2s,
+  box-shadow .1s;
+}
+
+.sidebar a:hover {
+  background: #2f89a9;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 0 rgba(0,0,0,.15);
+}
+
+.sidebar a:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 0 rgba(0,0,0,.12);
+}
+
+/* Close button inside menu */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 36px;
+  background: none;
+  border: none;
+  color: #818181;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #f1f1f1;
+}
+
+/* Dimmed backdrop overlay */
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  z-index: 5;
+}
+
+/* Show overlay when active */
+.sidebar-overlay.active {
+  display: block;
+}
+
+
+.menu-icon{
+  border-radius: 5px;
+  width: 30px;
+  height: 4px;
+  background-color: black;
+  margin: 6px 0;
+}
+
+.menu-btn{
+  border-radius: 5px;
+}

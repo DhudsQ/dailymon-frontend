@@ -1,0 +1,20 @@
+{
+  "home": {
+    "title": "¿Qué hay de nuevo?",
+    "content": "Ver todos los cambios realizados en esta nueva versión 1.0",
+    "see-changelog": "Ver Registro de Cambios",
+    "disclaimer": "DailyMon es un proyecto personal de un fan creado con fines de aprendizaje y práctica.\nPokémon y todos los nombres, personajes, imágenes y marcas comerciales relacionados son © Nintendo, Game Freak y Creatures Inc.\nEste proyecto no está afiliado a The Pokémon Company ni cuenta con su respaldo.",
+    "go-to-catch": "¡Atrapalo ya!"
+  },
+  "option": {
+    "home": "Inicio",
+    "capture": "Captura",
+    "pokedex": "Pokédex",
+    "achievements": "Logros"
+  },
+  "page-not-found": {
+    "title": "Página no encontrada",
+    "content": "La ruta <strong>{{ invalid_path }}</strong> no es válida.",
+    "go-home": "Ir al Inicio"
+  }
+}
