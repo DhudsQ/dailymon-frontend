@@ -1,0 +1,15 @@
+<div class="main-container">
+  <div class="first-section">
+    <img src="/assets/homeImage.png" alt="home image for home">
+    <div class="main-information">
+      <h1>{{ 'home.title' | translate }}</h1>
+      <p>{{ 'home.content' | translate }}</p>
+      <button mat-button (click)="seeChangelog()">{{ 'home.see-changelog' | translate }}</button>
+
+    </div>
+  </div>
+  <button mat-button (click)="seeChangelog()">{{ 'home.go-to-catch' | translate }}</button>
+  <div class="second-section">
+    <p>{{ 'home.disclaimer' | translate }}</p>
+  </div>
+</div>

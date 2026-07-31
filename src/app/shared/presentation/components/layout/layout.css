@@ -1,0 +1,23 @@
+
+.container-all{
+  min-height: 100vh;
+}
+.app-background {
+  position: fixed;
+  left: 0;
+  bottom: -500px;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+  pointer-events: none;
+}
+.main-toolbar{
+  background-color: transparent;
+}
+.footer{
+  position:relative ;
+  left:0px;
+  bottom:3%;
+  height:30px;
+  width:100%;
+}
