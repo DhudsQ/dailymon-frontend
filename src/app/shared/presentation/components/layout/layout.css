@@ -63,7 +63,7 @@
 
   box-shadow: 0 6px 0 rgba(0,0,0,.15);
 
-  font-size: clamp(14px, 5vw, 24px);
+  font-size: clamp(14px, 5vw, 20px);
   font-weight: 600;
   letter-spacing: 1px;
 
