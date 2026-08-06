@@ -13,7 +13,7 @@ export class PokedexStore {
   private readonly loadingSignal= signal<boolean>(false);
 
   readonly states=this.statesSignal.asReadonly();
-  readonly pokemon=this.pokemonSignal.asReadonly();
+  readonly pokemons=this.pokemonSignal.asReadonly();
   readonly error=this.errorSignal.asReadonly();
   readonly statesCount= computed(()=>this.statesSignal().length )
   readonly pokemonCount= computed(()=>this.pokemonSignal().length )
@@ -74,7 +74,7 @@ export class PokedexStore {
   }
 
   getPokemonById(id:number | null | undefined):Signal<Pokemon|undefined>{
-    return computed(()=>id?this.pokemon().find(pokemon=>pokemon.id===id):undefined);
+    return computed(()=>id?this.pokemons().find(pokemon=>pokemon.id===id):undefined);
   }
 
   private loadPokemonStates():void{

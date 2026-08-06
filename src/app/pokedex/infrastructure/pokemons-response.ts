@@ -22,6 +22,8 @@ export interface PokemonResource extends BaseResponse{
   weight:number;
 }
 
+
 export interface PokemonResponse extends BaseResponse{
-  pokemons:PokemonResource[];
+  pokemons: PokemonResource[];
 }
+

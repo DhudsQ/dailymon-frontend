@@ -1,0 +1,2941 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "pokedexNumber": 1,
+      "name": "bulbasaur",
+      "stats": [
+        45,
+        49,
+        49,
+        65,
+        65,
+        45
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+      "description": "A strange seed was planted on its back at birth. The plant sprouts and grows with this POKéMON.",
+      "weight": 69
+    },
+    {
+      "id": 2,
+      "pokedexNumber": 2,
+      "name": "ivysaur",
+      "stats": [
+        60,
+        62,
+        63,
+        80,
+        80,
+        60
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+      "description": "When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",
+      "weight": 130
+    },
+    {
+      "id": 3,
+      "pokedexNumber": 3,
+      "name": "venusaur",
+      "stats": [
+        80,
+        82,
+        83,
+        120,
+        100,
+        80
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+      "description": "The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+      "weight": 1000
+    },
+    {
+      "id": 4,
+      "pokedexNumber": 4,
+      "name": "charmander",
+      "stats": [
+        39,
+        52,
+        43,
+        60,
+        50,
+        65
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+      "description": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+      "weight": 85
+    },
+    {
+      "id": 5,
+      "pokedexNumber": 5,
+      "name": "charmeleon",
+      "stats": [
+        58,
+        64,
+        58,
+        80,
+        65,
+        80
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png",
+      "description": "When it swings its burning tail, it elevates the temperature to unbearably high levels.",
+      "weight": 190
+    },
+    {
+      "id": 6,
+      "pokedexNumber": 6,
+      "name": "charizard",
+      "stats": [
+        78,
+        84,
+        78,
+        109,
+        85,
+        100
+      ],
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+      "description": "It is said that Charizard’s fire burns hotter if it has experienced harsh battles.",
+      "weight": 905
+    },
+    {
+      "id": 7,
+      "pokedexNumber": 7,
+      "name": "squirtle",
+      "stats": [
+        44,
+        48,
+        65,
+        50,
+        64,
+        43
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+      "description": "After birth, its back swells and hardens into a shell. Powerfully sprays foam from its mouth.",
+      "weight": 90
+    },
+    {
+      "id": 8,
+      "pokedexNumber": 8,
+      "name": "wartortle",
+      "stats": [
+        59,
+        63,
+        80,
+        65,
+        80,
+        58
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+      "description": "Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",
+      "weight": 225
+    },
+    {
+      "id": 9,
+      "pokedexNumber": 9,
+      "name": "blastoise",
+      "stats": [
+        79,
+        83,
+        100,
+        85,
+        105,
+        78
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png",
+      "description": "A brutal POKéMON with pressurized water jets on its shell. They are used for high speed tackles.",
+      "weight": 855
+    },
+    {
+      "id": 10,
+      "pokedexNumber": 10,
+      "name": "caterpie",
+      "stats": [
+        45,
+        30,
+        35,
+        20,
+        20,
+        45
+      ],
+      "types": [
+        "bug"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png",
+      "description": "Its short feet are tipped with suction pads that enable it to tirelessly climb slopes and walls.",
+      "weight": 29
+    },
+    {
+      "id": 11,
+      "pokedexNumber": 11,
+      "name": "metapod",
+      "stats": [
+        50,
+        20,
+        55,
+        25,
+        25,
+        30
+      ],
+      "types": [
+        "bug"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/11.png",
+      "description": "This POKéMON is vulnerable to attack while its shell is soft, exposing its weak and tender body.",
+      "weight": 99
+    },
+    {
+      "id": 12,
+      "pokedexNumber": 12,
+      "name": "butterfree",
+      "stats": [
+        60,
+        45,
+        50,
+        90,
+        80,
+        70
+      ],
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png",
+      "description": "In battle, it flaps its wings at high speed to release highly toxic dust into the air.",
+      "weight": 320
+    },
+    {
+      "id": 13,
+      "pokedexNumber": 13,
+      "name": "weedle",
+      "stats": [
+        40,
+        35,
+        30,
+        20,
+        20,
+        50
+      ],
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png",
+      "description": "Often found in forests, eating leaves. It has a sharp venomous stinger on its head.",
+      "weight": 32
+    },
+    {
+      "id": 14,
+      "pokedexNumber": 14,
+      "name": "kakuna",
+      "stats": [
+        45,
+        25,
+        50,
+        25,
+        25,
+        35
+      ],
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/14.png",
+      "description": "Almost incapable of moving, this POKéMON can only harden its shell to protect itself from predators.",
+      "weight": 100
+    },
+    {
+      "id": 15,
+      "pokedexNumber": 15,
+      "name": "beedrill",
+      "stats": [
+        65,
+        90,
+        40,
+        45,
+        80,
+        75
+      ],
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png",
+      "description": "Flies at high speed and attacks using its large venomous stingers on its forelegs and tail.",
+      "weight": 295
+    },
+    {
+      "id": 16,
+      "pokedexNumber": 16,
+      "name": "pidgey",
+      "stats": [
+        40,
+        45,
+        40,
+        35,
+        35,
+        56
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png",
+      "description": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+      "weight": 18
+    },
+    {
+      "id": 17,
+      "pokedexNumber": 17,
+      "name": "pidgeotto",
+      "stats": [
+        63,
+        60,
+        55,
+        50,
+        50,
+        71
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/17.png",
+      "description": "Very protective of its sprawling territorial area, this POKéMON will fiercely peck at any intruder.",
+      "weight": 300
+    },
+    {
+      "id": 18,
+      "pokedexNumber": 18,
+      "name": "pidgeot",
+      "stats": [
+        83,
+        80,
+        75,
+        70,
+        70,
+        101
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png",
+      "description": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP.",
+      "weight": 395
+    },
+    {
+      "id": 19,
+      "pokedexNumber": 19,
+      "name": "rattata",
+      "stats": [
+        30,
+        56,
+        35,
+        25,
+        35,
+        72
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png",
+      "description": "Living wherever there is food available, it ceaselessly scav­ enges for edibles the entire day.",
+      "weight": 35
+    },
+    {
+      "id": 20,
+      "pokedexNumber": 20,
+      "name": "raticate",
+      "stats": [
+        55,
+        81,
+        60,
+        50,
+        70,
+        97
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/20.png",
+      "description": "It uses its whis­ kers to maintain its balance. It apparently slows down if they are cut off.",
+      "weight": 185
+    },
+    {
+      "id": 21,
+      "pokedexNumber": 21,
+      "name": "spearow",
+      "stats": [
+        40,
+        60,
+        30,
+        31,
+        31,
+        70
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/21.png",
+      "description": "Eats bugs in grassy areas. It has to flap its short wings at high speed to stay airborne.",
+      "weight": 20
+    },
+    {
+      "id": 22,
+      "pokedexNumber": 22,
+      "name": "fearow",
+      "stats": [
+        65,
+        90,
+        65,
+        61,
+        61,
+        100
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/22.png",
+      "description": "With its huge and magnificent wings, it can keep aloft without ever having to land for rest.",
+      "weight": 380
+    },
+    {
+      "id": 23,
+      "pokedexNumber": 23,
+      "name": "ekans",
+      "stats": [
+        35,
+        60,
+        44,
+        40,
+        54,
+        55
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/23.png",
+      "description": "Moves silently and stealthily. Eats the eggs of birds, such as PIDGEY and SPEAROW, whole.",
+      "weight": 69
+    },
+    {
+      "id": 24,
+      "pokedexNumber": 24,
+      "name": "arbok",
+      "stats": [
+        60,
+        95,
+        69,
+        65,
+        79,
+        80
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/24.png",
+      "description": "It is rumored that the ferocious warning markings on its belly differ from area to area.",
+      "weight": 650
+    },
+    {
+      "id": 25,
+      "pokedexNumber": 25,
+      "name": "pikachu",
+      "stats": [
+        35,
+        55,
+        40,
+        50,
+        50,
+        90
+      ],
+      "types": [
+        "electric"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+      "description": "When several of these POKéMON gather, their electricity could build and cause lightning storms.",
+      "weight": 60
+    },
+    {
+      "id": 26,
+      "pokedexNumber": 26,
+      "name": "raichu",
+      "stats": [
+        60,
+        90,
+        55,
+        90,
+        80,
+        110
+      ],
+      "types": [
+        "electric"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
+      "description": "Its long tail serves as a ground to protect itself from its own high voltage power.",
+      "weight": 300
+    },
+    {
+      "id": 27,
+      "pokedexNumber": 27,
+      "name": "sandshrew",
+      "stats": [
+        50,
+        75,
+        85,
+        20,
+        30,
+        40
+      ],
+      "types": [
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/27.png",
+      "description": "Burrows deep underground in arid locations far from water. It only emerges to hunt for food.",
+      "weight": 120
+    },
+    {
+      "id": 28,
+      "pokedexNumber": 28,
+      "name": "sandslash",
+      "stats": [
+        75,
+        100,
+        110,
+        45,
+        55,
+        65
+      ],
+      "types": [
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png",
+      "description": "Curls up into a spiny ball when threatened. It can roll while curled up to attack or escape.",
+      "weight": 295
+    },
+    {
+      "id": 29,
+      "pokedexNumber": 29,
+      "name": "nidoran-f",
+      "stats": [
+        55,
+        47,
+        52,
+        40,
+        40,
+        41
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/29.png",
+      "description": "Although small, its venomous barbs render this POKéMON dangerous. The female has smaller horns.",
+      "weight": 70
+    },
+    {
+      "id": 30,
+      "pokedexNumber": 30,
+      "name": "nidorina",
+      "stats": [
+        70,
+        62,
+        67,
+        55,
+        55,
+        56
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png",
+      "description": "The female's horn develops slowly. Prefers physical attacks such as clawing and biting.",
+      "weight": 200
+    },
+    {
+      "id": 31,
+      "pokedexNumber": 31,
+      "name": "nidoqueen",
+      "stats": [
+        90,
+        92,
+        87,
+        75,
+        85,
+        76
+      ],
+      "types": [
+        "poison",
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/31.png",
+      "description": "Its hard scales provide strong protection. It uses its hefty bulk to execute powerful moves.",
+      "weight": 600
+    },
+    {
+      "id": 32,
+      "pokedexNumber": 32,
+      "name": "nidoran-m",
+      "stats": [
+        46,
+        57,
+        40,
+        40,
+        40,
+        50
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/32.png",
+      "description": "Stiffens its ears to sense danger. The larger its horns, the more powerful its secreted venom.",
+      "weight": 90
+    },
+    {
+      "id": 33,
+      "pokedexNumber": 33,
+      "name": "nidorino",
+      "stats": [
+        61,
+        72,
+        57,
+        55,
+        55,
+        65
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/33.png",
+      "description": "An aggressive POKéMON that is quick to attack. The horn on its head secretes a powerful venom.",
+      "weight": 195
+    },
+    {
+      "id": 34,
+      "pokedexNumber": 34,
+      "name": "nidoking",
+      "stats": [
+        81,
+        102,
+        77,
+        85,
+        75,
+        85
+      ],
+      "types": [
+        "poison",
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/34.png",
+      "description": "It uses its powerful tail in battle to smash, constrict, then break the prey's bones.",
+      "weight": 620
+    },
+    {
+      "id": 35,
+      "pokedexNumber": 35,
+      "name": "clefairy",
+      "stats": [
+        70,
+        45,
+        48,
+        60,
+        65,
+        35
+      ],
+      "types": [
+        "fairy"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png",
+      "description": "Its magical and cute appeal has many admirers. It is rare and found only in certain areas.",
+      "weight": 75
+    },
+    {
+      "id": 36,
+      "pokedexNumber": 36,
+      "name": "clefable",
+      "stats": [
+        95,
+        70,
+        73,
+        95,
+        90,
+        60
+      ],
+      "types": [
+        "fairy"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png",
+      "description": "A timid fairy POKéMON that is rarely seen. It will run and hide the moment it senses people.",
+      "weight": 400
+    },
+    {
+      "id": 37,
+      "pokedexNumber": 37,
+      "name": "vulpix",
+      "stats": [
+        38,
+        41,
+        40,
+        50,
+        65,
+        65
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png",
+      "description": "At the time of birth, it has just one tail. The tail splits from its tip as it grows older.",
+      "weight": 99
+    },
+    {
+      "id": 38,
+      "pokedexNumber": 38,
+      "name": "ninetales",
+      "stats": [
+        73,
+        76,
+        75,
+        81,
+        100,
+        100
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/38.png",
+      "description": "Very smart and very vengeful. Grabbing one of its many tails could result in a 1000-year curse.",
+      "weight": 199
+    },
+    {
+      "id": 39,
+      "pokedexNumber": 39,
+      "name": "jigglypuff",
+      "stats": [
+        115,
+        45,
+        20,
+        45,
+        25,
+        20
+      ],
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png",
+      "description": "When its huge eyes light up, it sings a mysteriously soothing melody that lulls its enemies to sleep.",
+      "weight": 55
+    },
+    {
+      "id": 40,
+      "pokedexNumber": 40,
+      "name": "wigglytuff",
+      "stats": [
+        140,
+        70,
+        45,
+        85,
+        50,
+        45
+      ],
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/40.png",
+      "description": "The body is soft and rubbery. When angered, it will suck in air and inflate itself to an enormous size.",
+      "weight": 120
+    },
+    {
+      "id": 41,
+      "pokedexNumber": 41,
+      "name": "zubat",
+      "stats": [
+        40,
+        45,
+        35,
+        30,
+        40,
+        55
+      ],
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png",
+      "description": "It has no eyes. Instead, it relies on its ultrasonic cries for echo location to flit about in darkness.",
+      "weight": 75
+    },
+    {
+      "id": 42,
+      "pokedexNumber": 42,
+      "name": "golbat",
+      "stats": [
+        75,
+        80,
+        70,
+        65,
+        75,
+        90
+      ],
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/42.png",
+      "description": "It clamps down on its prey with needle- sharp fangs and drains over 10 ounces of blood in one gulp.",
+      "weight": 550
+    },
+    {
+      "id": 43,
+      "pokedexNumber": 43,
+      "name": "oddish",
+      "stats": [
+        45,
+        50,
+        55,
+        75,
+        65,
+        30
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/43.png",
+      "description": "Its scientific name is “Oddium Wanderus.” At night, it is said to walk nearly 1,000 feet on its two roots.",
+      "weight": 54
+    },
+    {
+      "id": 44,
+      "pokedexNumber": 44,
+      "name": "gloom",
+      "stats": [
+        60,
+        65,
+        70,
+        85,
+        75,
+        40
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/44.png",
+      "description": "Its pistils exude an incredibly foul odor. The horrid stench can cause fainting at a distance of 1.25 miles.",
+      "weight": 86
+    },
+    {
+      "id": 45,
+      "pokedexNumber": 45,
+      "name": "vileplume",
+      "stats": [
+        75,
+        80,
+        85,
+        110,
+        90,
+        50
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/45.png",
+      "description": "Its petals are the largest in the world. It fiendishly scatters allergy-causing pollen from its petals.",
+      "weight": 186
+    },
+    {
+      "id": 46,
+      "pokedexNumber": 46,
+      "name": "paras",
+      "stats": [
+        35,
+        70,
+        55,
+        45,
+        55,
+        25
+      ],
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/46.png",
+      "description": "Growing out of the bug’s back are mushrooms called tochukaso. The mushrooms grow with the bug host.",
+      "weight": 54
+    },
+    {
+      "id": 47,
+      "pokedexNumber": 47,
+      "name": "parasect",
+      "stats": [
+        60,
+        95,
+        80,
+        60,
+        80,
+        30
+      ],
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/47.png",
+      "description": "It scatters toxic spores from the mushroom cap. In China, the spores are used as herbal medicine.",
+      "weight": 295
+    },
+    {
+      "id": 48,
+      "pokedexNumber": 48,
+      "name": "venonat",
+      "stats": [
+        60,
+        55,
+        50,
+        40,
+        55,
+        45
+      ],
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/48.png",
+      "description": "Its eyes act as radar, enabling it to be active in darkness. The eyes can also shoot powerful beams.",
+      "weight": 300
+    },
+    {
+      "id": 49,
+      "pokedexNumber": 49,
+      "name": "venomoth",
+      "stats": [
+        70,
+        65,
+        60,
+        90,
+        75,
+        90
+      ],
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/49.png",
+      "description": "The wings are covered with dustlike scales. Every time it flaps its wings, it looses highly toxic dust.",
+      "weight": 125
+    },
+    {
+      "id": 50,
+      "pokedexNumber": 50,
+      "name": "diglett",
+      "stats": [
+        10,
+        55,
+        25,
+        35,
+        45,
+        95
+      ],
+      "types": [
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/50.png",
+      "description": "It burrows through the ground at a shallow depth. It leaves raised earth in its wake, making it easy to spot.",
+      "weight": 8
+    },
+    {
+      "id": 51,
+      "pokedexNumber": 51,
+      "name": "dugtrio",
+      "stats": [
+        35,
+        100,
+        50,
+        50,
+        70,
+        120
+      ],
+      "types": [
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/51.png",
+      "description": "In battle, it digs through the ground and strikes the unsuspecting foe from an unexpected direction.",
+      "weight": 333
+    },
+    {
+      "id": 52,
+      "pokedexNumber": 52,
+      "name": "meowth",
+      "stats": [
+        40,
+        45,
+        35,
+        40,
+        40,
+        90
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png",
+      "description": "All it does is sleep during the daytime. At night, it patrols its territory with its eyes aglow.",
+      "weight": 42
+    },
+    {
+      "id": 53,
+      "pokedexNumber": 53,
+      "name": "persian",
+      "stats": [
+        65,
+        70,
+        60,
+        65,
+        65,
+        115
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/53.png",
+      "description": "Has a vicious temperament. Beware if it raises its tail straight up. It is a signal that it is about to pounce and bite.",
+      "weight": 320
+    },
+    {
+      "id": 54,
+      "pokedexNumber": 54,
+      "name": "psyduck",
+      "stats": [
+        50,
+        52,
+        48,
+        65,
+        50,
+        55
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png",
+      "description": "It is constantly wracked by a headache. When the headache turns intense, it begins using mysterious powers.",
+      "weight": 196
+    },
+    {
+      "id": 55,
+      "pokedexNumber": 55,
+      "name": "golduck",
+      "stats": [
+        80,
+        82,
+        78,
+        95,
+        80,
+        85
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/55.png",
+      "description": "The forelegs are webbed, helping to make it an adept swimmer. It can be seen swimming elegantly in lakes, etc.",
+      "weight": 766
+    },
+    {
+      "id": 56,
+      "pokedexNumber": 56,
+      "name": "mankey",
+      "stats": [
+        40,
+        80,
+        35,
+        35,
+        45,
+        70
+      ],
+      "types": [
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/56.png",
+      "description": "Light and agile on its feet, and ferocious in temperament. When angered, it flies into an uncontrollable frenzy.",
+      "weight": 280
+    },
+    {
+      "id": 57,
+      "pokedexNumber": 57,
+      "name": "primeape",
+      "stats": [
+        65,
+        105,
+        60,
+        60,
+        70,
+        95
+      ],
+      "types": [
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png",
+      "description": "It is always outrageously furious. If it gives chase, it will tenaciously track the target no matter how far.",
+      "weight": 320
+    },
+    {
+      "id": 58,
+      "pokedexNumber": 58,
+      "name": "growlithe",
+      "stats": [
+        55,
+        70,
+        45,
+        70,
+        50,
+        60
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png",
+      "description": "Very friendly and faithful to people. It will try to repel enemies by barking and biting.",
+      "weight": 190
+    },
+    {
+      "id": 59,
+      "pokedexNumber": 59,
+      "name": "arcanine",
+      "stats": [
+        90,
+        110,
+        80,
+        100,
+        80,
+        95
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+      "description": "A POKéMON that is described in Chinese legends. It is said to race at an unbelievable speed.",
+      "weight": 1550
+    },
+    {
+      "id": 60,
+      "pokedexNumber": 60,
+      "name": "poliwag",
+      "stats": [
+        40,
+        50,
+        40,
+        40,
+        40,
+        90
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/60.png",
+      "description": "Its slick black skin is thin and damp. A part of its internal organs can be seen through the skin as a spiral pattern.",
+      "weight": 124
+    },
+    {
+      "id": 61,
+      "pokedexNumber": 61,
+      "name": "poliwhirl",
+      "stats": [
+        65,
+        65,
+        65,
+        50,
+        50,
+        90
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/61.png",
+      "description": "Its two legs are well developed. Even though it can live on the ground, it prefers living in water.",
+      "weight": 200
+    },
+    {
+      "id": 62,
+      "pokedexNumber": 62,
+      "name": "poliwrath",
+      "stats": [
+        90,
+        95,
+        95,
+        70,
+        90,
+        70
+      ],
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/62.png",
+      "description": "An adept swimmer, it knows the front crawl, butterfly, and more. It is faster than the best human swimmers.",
+      "weight": 540
+    },
+    {
+      "id": 63,
+      "pokedexNumber": 63,
+      "name": "abra",
+      "stats": [
+        25,
+        20,
+        15,
+        105,
+        55,
+        90
+      ],
+      "types": [
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png",
+      "description": "It sleeps for 18 hours a day. It uses a variety of extrasensory powers even while asleep.",
+      "weight": 195
+    },
+    {
+      "id": 64,
+      "pokedexNumber": 64,
+      "name": "kadabra",
+      "stats": [
+        40,
+        35,
+        30,
+        120,
+        70,
+        105
+      ],
+      "types": [
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/64.png",
+      "description": "It happened one morning - a boy with extrasensory powers awoke in bed transformed into KADABRA.",
+      "weight": 565
+    },
+    {
+      "id": 65,
+      "pokedexNumber": 65,
+      "name": "alakazam",
+      "stats": [
+        55,
+        50,
+        45,
+        135,
+        95,
+        120
+      ],
+      "types": [
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png",
+      "description": "It does not like physical attacks very much. Instead, it freely uses extra  sensory powers to defeat foes.",
+      "weight": 480
+    },
+    {
+      "id": 66,
+      "pokedexNumber": 66,
+      "name": "machop",
+      "stats": [
+        70,
+        80,
+        50,
+        35,
+        35,
+        35
+      ],
+      "types": [
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png",
+      "description": "Its whole body is composed of muscles. Even though it’s the size of a human child, it can hurl 100 grown-ups.",
+      "weight": 195
+    },
+    {
+      "id": 67,
+      "pokedexNumber": 67,
+      "name": "machoke",
+      "stats": [
+        80,
+        100,
+        70,
+        50,
+        60,
+        45
+      ],
+      "types": [
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/67.png",
+      "description": "Its formidable body never gets tired. It helps people by doing work such as the moving of heavy goods.",
+      "weight": 705
+    },
+    {
+      "id": 68,
+      "pokedexNumber": 68,
+      "name": "machamp",
+      "stats": [
+        90,
+        130,
+        80,
+        65,
+        85,
+        55
+      ],
+      "types": [
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png",
+      "description": "Its four ruggedly developed arms can launch a flurry of 1,000 punches in just two seconds.",
+      "weight": 1300
+    },
+    {
+      "id": 69,
+      "pokedexNumber": 69,
+      "name": "bellsprout",
+      "stats": [
+        50,
+        75,
+        35,
+        70,
+        30,
+        40
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/69.png",
+      "description": "Its bud looks like a human face. Because of the bud, it is rumored to be a type of legendary mandrake plant.",
+      "weight": 40
+    },
+    {
+      "id": 70,
+      "pokedexNumber": 70,
+      "name": "weepinbell",
+      "stats": [
+        65,
+        90,
+        50,
+        85,
+        45,
+        55
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/70.png",
+      "description": "The leafy parts act as cutters for slashing foes. It spits a fluid that dissolves everything.",
+      "weight": 64
+    },
+    {
+      "id": 71,
+      "pokedexNumber": 71,
+      "name": "victreebel",
+      "stats": [
+        80,
+        105,
+        65,
+        100,
+        70,
+        70
+      ],
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/71.png",
+      "description": "Lures prey into its mouth with a honeylike aroma. The helpless prey is melted with a dissolving fluid.",
+      "weight": 155
+    },
+    {
+      "id": 72,
+      "pokedexNumber": 72,
+      "name": "tentacool",
+      "stats": [
+        40,
+        40,
+        35,
+        50,
+        100,
+        70
+      ],
+      "types": [
+        "water",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/72.png",
+      "description": "Its eyes are as transparent as crystals. From them, it shoots mysterious beams of light.",
+      "weight": 455
+    },
+    {
+      "id": 73,
+      "pokedexNumber": 73,
+      "name": "tentacruel",
+      "stats": [
+        80,
+        70,
+        65,
+        80,
+        120,
+        100
+      ],
+      "types": [
+        "water",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/73.png",
+      "description": "It has 80 tentacles that move about freely. They can sting, causing poisoning and sharp, stabbing pain.",
+      "weight": 550
+    },
+    {
+      "id": 74,
+      "pokedexNumber": 74,
+      "name": "geodude",
+      "stats": [
+        40,
+        80,
+        100,
+        30,
+        30,
+        20
+      ],
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/74.png",
+      "description": "Its round form makes it easy to pick up. Some people have used them to hurl at each other in a snowball fight.",
+      "weight": 200
+    },
+    {
+      "id": 75,
+      "pokedexNumber": 75,
+      "name": "graveler",
+      "stats": [
+        55,
+        95,
+        115,
+        45,
+        45,
+        35
+      ],
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png",
+      "description": "Be careful while hiking on mountain trails. GRAVELER may come rolling down the path without slowing.",
+      "weight": 1050
+    },
+    {
+      "id": 76,
+      "pokedexNumber": 76,
+      "name": "golem",
+      "stats": [
+        80,
+        120,
+        130,
+        55,
+        65,
+        45
+      ],
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png",
+      "description": "It is enclosed in a hard shell that is as rugged as slabs of rock. It sheds skin once a year to grow larger.",
+      "weight": 3000
+    },
+    {
+      "id": 77,
+      "pokedexNumber": 77,
+      "name": "ponyta",
+      "stats": [
+        50,
+        85,
+        55,
+        65,
+        65,
+        90
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png",
+      "description": "Its body is light, and its legs are incredibly powerful. It can clear Ayers Rock in one leap.",
+      "weight": 300
+    },
+    {
+      "id": 78,
+      "pokedexNumber": 78,
+      "name": "rapidash",
+      "stats": [
+        65,
+        100,
+        70,
+        80,
+        80,
+        105
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/78.png",
+      "description": "It can gallop at a top speed of 150 miles per hour. It can race as fast as a bullet train while ablaze.",
+      "weight": 950
+    },
+    {
+      "id": 79,
+      "pokedexNumber": 79,
+      "name": "slowpoke",
+      "stats": [
+        90,
+        65,
+        65,
+        40,
+        40,
+        15
+      ],
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png",
+      "description": "It is always vacantly lost in thought, but no one knows what it is thinking about. It is good at fishing with its tail.",
+      "weight": 360
+    },
+    {
+      "id": 80,
+      "pokedexNumber": 80,
+      "name": "slowbro",
+      "stats": [
+        95,
+        75,
+        110,
+        100,
+        80,
+        30
+      ],
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png",
+      "description": "When a SLOWPOKE went hunting in the sea, its tail was bitten by a SHELLDER. That made it evolve into SLOWBRO.",
+      "weight": 785
+    },
+    {
+      "id": 81,
+      "pokedexNumber": 81,
+      "name": "magnemite",
+      "stats": [
+        25,
+        35,
+        70,
+        95,
+        55,
+        45
+      ],
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/81.png",
+      "description": "It moves while constantly hovering. It discharges THUNDER WAVE and so on from the units at its sides.",
+      "weight": 60
+    },
+    {
+      "id": 82,
+      "pokedexNumber": 82,
+      "name": "magneton",
+      "stats": [
+        50,
+        60,
+        95,
+        120,
+        70,
+        70
+      ],
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/82.png",
+      "description": "A linked cluster formed of several MAGNEMITE. It discharges powerful magnetic waves at high voltage.",
+      "weight": 600
+    },
+    {
+      "id": 83,
+      "pokedexNumber": 83,
+      "name": "farfetchd",
+      "stats": [
+        52,
+        90,
+        55,
+        58,
+        62,
+        60
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png",
+      "description": "It always walks about with a plant stalk clamped in its beak. The stalk is used for building its nest.",
+      "weight": 150
+    },
+    {
+      "id": 84,
+      "pokedexNumber": 84,
+      "name": "doduo",
+      "stats": [
+        35,
+        85,
+        45,
+        35,
+        35,
+        75
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/84.png",
+      "description": "A two-headed POKéMON that was discovered as a sudden mutation. It runs at a pace of over 60 miles per hour.",
+      "weight": 392
+    },
+    {
+      "id": 85,
+      "pokedexNumber": 85,
+      "name": "dodrio",
+      "stats": [
+        60,
+        110,
+        70,
+        60,
+        60,
+        110
+      ],
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png",
+      "description": "An odd species that is rarely found. The three heads respectively represent joy, sadness, and anger.",
+      "weight": 852
+    },
+    {
+      "id": 86,
+      "pokedexNumber": 86,
+      "name": "seel",
+      "stats": [
+        65,
+        45,
+        55,
+        45,
+        70,
+        45
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/86.png",
+      "description": "Covered with light blue fur, its hide is thick and tough. It is active in bitter cold of minus 40 degrees Fahrenheit.",
+      "weight": 900
+    },
+    {
+      "id": 87,
+      "pokedexNumber": 87,
+      "name": "dewgong",
+      "stats": [
+        90,
+        70,
+        80,
+        70,
+        95,
+        70
+      ],
+      "types": [
+        "water",
+        "ice"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png",
+      "description": "Its body is covered with a pure white fur. The colder the weather, the more active it becomes.",
+      "weight": 1200
+    },
+    {
+      "id": 88,
+      "pokedexNumber": 88,
+      "name": "grimer",
+      "stats": [
+        80,
+        80,
+        50,
+        40,
+        50,
+        25
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/88.png",
+      "description": "Sludge exposed to X rays from the moon transformed into GRIMER. It loves feeding on filthy things.",
+      "weight": 300
+    },
+    {
+      "id": 89,
+      "pokedexNumber": 89,
+      "name": "muk",
+      "stats": [
+        105,
+        105,
+        75,
+        65,
+        100,
+        50
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/89.png",
+      "description": "It is usually undetectable because it blends in with the ground. Touching it can cause terrible poisoning.",
+      "weight": 300
+    },
+    {
+      "id": 90,
+      "pokedexNumber": 90,
+      "name": "shellder",
+      "stats": [
+        30,
+        65,
+        100,
+        45,
+        25,
+        40
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/90.png",
+      "description": "It is encased in a shell that is harder than diamond. Inside, however, it is surprisingly tender.",
+      "weight": 40
+    },
+    {
+      "id": 91,
+      "pokedexNumber": 91,
+      "name": "cloyster",
+      "stats": [
+        50,
+        95,
+        180,
+        85,
+        45,
+        70
+      ],
+      "types": [
+        "water",
+        "ice"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/91.png",
+      "description": "Its shell is extremely hard. It cannot be shattered, even with a bomb. The shell opens only when it is attacking.",
+      "weight": 1325
+    },
+    {
+      "id": 92,
+      "pokedexNumber": 92,
+      "name": "gastly",
+      "stats": [
+        30,
+        35,
+        30,
+        100,
+        35,
+        80
+      ],
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png",
+      "description": "A being that exists as a thin gas. It can topple an Indian elephant by enveloping the prey in two seconds.",
+      "weight": 1
+    },
+    {
+      "id": 93,
+      "pokedexNumber": 93,
+      "name": "haunter",
+      "stats": [
+        45,
+        50,
+        45,
+        115,
+        55,
+        95
+      ],
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png",
+      "description": "If you get the feeling of being watched in darkness when nobody is around, HAUNTER is there.",
+      "weight": 1
+    },
+    {
+      "id": 94,
+      "pokedexNumber": 94,
+      "name": "gengar",
+      "stats": [
+        60,
+        65,
+        60,
+        130,
+        75,
+        110
+      ],
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
+      "description": "It is said to emerge from darkness to steal the lives of those who become lost in mountains.",
+      "weight": 405
+    },
+    {
+      "id": 95,
+      "pokedexNumber": 95,
+      "name": "onix",
+      "stats": [
+        35,
+        45,
+        160,
+        30,
+        45,
+        70
+      ],
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png",
+      "description": "It usually lives underground. It searches for food while boring its way through the ground at 50 miles per hour.",
+      "weight": 2100
+    },
+    {
+      "id": 96,
+      "pokedexNumber": 96,
+      "name": "drowzee",
+      "stats": [
+        60,
+        48,
+        45,
+        43,
+        90,
+        42
+      ],
+      "types": [
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/96.png",
+      "description": "A descendent of the legendary animal baku, which is said to eat dreams. It is skilled at hypnotism.",
+      "weight": 324
+    },
+    {
+      "id": 97,
+      "pokedexNumber": 97,
+      "name": "hypno",
+      "stats": [
+        85,
+        73,
+        70,
+        73,
+        115,
+        67
+      ],
+      "types": [
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/97.png",
+      "description": "It carries a pendulum-like device. There once was an incident in which it took away a child it hypnotized.",
+      "weight": 756
+    },
+    {
+      "id": 98,
+      "pokedexNumber": 98,
+      "name": "krabby",
+      "stats": [
+        30,
+        105,
+        90,
+        25,
+        25,
+        50
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/98.png",
+      "description": "It can be found near the sea. The large pincers grow back if they are torn out of their sockets.",
+      "weight": 65
+    },
+    {
+      "id": 99,
+      "pokedexNumber": 99,
+      "name": "kingler",
+      "stats": [
+        55,
+        130,
+        115,
+        50,
+        50,
+        75
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/99.png",
+      "description": "Its large and hard pincer has 10,000- horsepower strength. However, being so big, it is unwieldy to move.",
+      "weight": 600
+    },
+    {
+      "id": 100,
+      "pokedexNumber": 100,
+      "name": "voltorb",
+      "stats": [
+        40,
+        30,
+        50,
+        55,
+        55,
+        100
+      ],
+      "types": [
+        "electric"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png",
+      "description": "A life-form whose identity is unknown. It is said to SCREECH or suddenly SELFDESTRUCT.",
+      "weight": 104
+    },
+    {
+      "id": 101,
+      "pokedexNumber": 101,
+      "name": "electrode",
+      "stats": [
+        60,
+        50,
+        70,
+        80,
+        80,
+        150
+      ],
+      "types": [
+        "electric"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/101.png",
+      "description": "It explodes in response to even minor stimuli. It is feared, with the nickname of “The Bomb Ball.”",
+      "weight": 666
+    },
+    {
+      "id": 102,
+      "pokedexNumber": 102,
+      "name": "exeggcute",
+      "stats": [
+        60,
+        40,
+        80,
+        60,
+        45,
+        40
+      ],
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/102.png",
+      "description": "Even though it appears to be eggs of some sort, it was discovered to be a life- form more like plant seeds.",
+      "weight": 25
+    },
+    {
+      "id": 103,
+      "pokedexNumber": 103,
+      "name": "exeggutor",
+      "stats": [
+        95,
+        95,
+        85,
+        125,
+        75,
+        55
+      ],
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png",
+      "description": "It is called “The Walking Tropical Rainforest.” Each of the nuts has a face and a will of its own.",
+      "weight": 1200
+    },
+    {
+      "id": 104,
+      "pokedexNumber": 104,
+      "name": "cubone",
+      "stats": [
+        50,
+        50,
+        95,
+        40,
+        50,
+        35
+      ],
+      "types": [
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/104.png",
+      "description": "It wears the skull of its dead mother on its head. When it becomes lonesome, it is said to cry loudly.",
+      "weight": 65
+    },
+    {
+      "id": 105,
+      "pokedexNumber": 105,
+      "name": "marowak",
+      "stats": [
+        60,
+        80,
+        110,
+        50,
+        80,
+        45
+      ],
+      "types": [
+        "ground"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/105.png",
+      "description": "It is small and was originally very weak. Its temperament turned ferocious when it began using bones.",
+      "weight": 450
+    },
+    {
+      "id": 106,
+      "pokedexNumber": 106,
+      "name": "hitmonlee",
+      "stats": [
+        50,
+        120,
+        53,
+        35,
+        110,
+        87
+      ],
+      "types": [
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/106.png",
+      "description": "The legs freely contract and stretch. The stretchy legs allow it to hit a distant foe with a rising kick.",
+      "weight": 498
+    },
+    {
+      "id": 107,
+      "pokedexNumber": 107,
+      "name": "hitmonchan",
+      "stats": [
+        50,
+        105,
+        79,
+        35,
+        110,
+        76
+      ],
+      "types": [
+        "fighting"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/107.png",
+      "description": "The spirit of a pro boxer has infused this POKéMON. It throws punches that are faster than a bullet train.",
+      "weight": 502
+    },
+    {
+      "id": 108,
+      "pokedexNumber": 108,
+      "name": "lickitung",
+      "stats": [
+        90,
+        55,
+        75,
+        60,
+        75,
+        30
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/108.png",
+      "description": "Its tongue is twice the length of its body. It can be moved like an arm for grabbing food and attacking.",
+      "weight": 655
+    },
+    {
+      "id": 109,
+      "pokedexNumber": 109,
+      "name": "koffing",
+      "stats": [
+        40,
+        65,
+        95,
+        60,
+        45,
+        35
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/109.png",
+      "description": "Its thin, balloon-like body is inflated by horribly toxic gases. It reeks when it is nearby.",
+      "weight": 10
+    },
+    {
+      "id": 110,
+      "pokedexNumber": 110,
+      "name": "weezing",
+      "stats": [
+        65,
+        90,
+        120,
+        85,
+        70,
+        60
+      ],
+      "types": [
+        "poison"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/110.png",
+      "description": "Very rarely, a sudden mutation can result in two small KOFFING twins becoming conjoined as a WEEZING.",
+      "weight": 95
+    },
+    {
+      "id": 111,
+      "pokedexNumber": 111,
+      "name": "rhyhorn",
+      "stats": [
+        80,
+        85,
+        95,
+        30,
+        30,
+        25
+      ],
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/111.png",
+      "description": "Strong, but not too bright, this POKéMON can shatter even a skyscraper with its charging TACKLES.",
+      "weight": 1150
+    },
+    {
+      "id": 112,
+      "pokedexNumber": 112,
+      "name": "rhydon",
+      "stats": [
+        105,
+        130,
+        120,
+        45,
+        45,
+        40
+      ],
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/112.png",
+      "description": "It begins walking on its hind legs after evolution. It can punch holes through boulders with its horn.",
+      "weight": 1200
+    },
+    {
+      "id": 113,
+      "pokedexNumber": 113,
+      "name": "chansey",
+      "stats": [
+        250,
+        5,
+        5,
+        35,
+        105,
+        50
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/113.png",
+      "description": "It lays several eggs a day. The eggs are apparently rich in nutrients and extremely delicious.",
+      "weight": 346
+    },
+    {
+      "id": 114,
+      "pokedexNumber": 114,
+      "name": "tangela",
+      "stats": [
+        65,
+        55,
+        115,
+        100,
+        40,
+        60
+      ],
+      "types": [
+        "grass"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/114.png",
+      "description": "Blue plant vines cloak the POKéMON’s identity in a tangled mass. It entangles anything that gets close.",
+      "weight": 350
+    },
+    {
+      "id": 115,
+      "pokedexNumber": 115,
+      "name": "kangaskhan",
+      "stats": [
+        105,
+        95,
+        80,
+        40,
+        80,
+        90
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/115.png",
+      "description": "The female raises its offspring in a pouch on its belly. It is skilled at attacking using COMET PUNCH.",
+      "weight": 800
+    },
+    {
+      "id": 116,
+      "pokedexNumber": 116,
+      "name": "horsea",
+      "stats": [
+        30,
+        40,
+        70,
+        70,
+        25,
+        60
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/116.png",
+      "description": "It maintains balance using its tail, which is wound up like a coil. It may spray ink from its mouth.",
+      "weight": 80
+    },
+    {
+      "id": 117,
+      "pokedexNumber": 117,
+      "name": "seadra",
+      "stats": [
+        55,
+        65,
+        95,
+        95,
+        45,
+        85
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/117.png",
+      "description": "Its body bristles with sharp spikes. Carelessly trying to touch it could cause fainting from the spikes.",
+      "weight": 250
+    },
+    {
+      "id": 118,
+      "pokedexNumber": 118,
+      "name": "goldeen",
+      "stats": [
+        45,
+        67,
+        60,
+        35,
+        50,
+        63
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/118.png",
+      "description": "Its dorsal and pectoral fins are strongly developed like muscles. It can swim at a speed of five knots.",
+      "weight": 150
+    },
+    {
+      "id": 119,
+      "pokedexNumber": 119,
+      "name": "seaking",
+      "stats": [
+        80,
+        92,
+        65,
+        65,
+        80,
+        68
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/119.png",
+      "description": "The horn on its head is sharp like a drill. It bores a hole in a boulder to make its nest.",
+      "weight": 390
+    },
+    {
+      "id": 120,
+      "pokedexNumber": 120,
+      "name": "staryu",
+      "stats": [
+        30,
+        45,
+        55,
+        70,
+        55,
+        85
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/120.png",
+      "description": "It appears in large numbers by seashores. At night, its central core flashes with a red light.",
+      "weight": 345
+    },
+    {
+      "id": 121,
+      "pokedexNumber": 121,
+      "name": "starmie",
+      "stats": [
+        60,
+        75,
+        85,
+        100,
+        85,
+        115
+      ],
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/121.png",
+      "description": "This POKéMON has a geometric body. Because of its body, the locals suspect that it is an alien creature.",
+      "weight": 800
+    },
+    {
+      "id": 122,
+      "pokedexNumber": 122,
+      "name": "mr-mime",
+      "stats": [
+        40,
+        45,
+        65,
+        100,
+        120,
+        90
+      ],
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png",
+      "description": "It is adept at conning people. It is said to be able to create walls out of thin air by miming.",
+      "weight": 545
+    },
+    {
+      "id": 123,
+      "pokedexNumber": 123,
+      "name": "scyther",
+      "stats": [
+        70,
+        110,
+        80,
+        55,
+        80,
+        105
+      ],
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/123.png",
+      "description": "It tears and shreds prey with its wickedly sharp scythes. It very rarely spreads its wings to fly.",
+      "weight": 560
+    },
+    {
+      "id": 124,
+      "pokedexNumber": 124,
+      "name": "jynx",
+      "stats": [
+        65,
+        50,
+        35,
+        115,
+        95,
+        95
+      ],
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/124.png",
+      "description": "It speaks using a language that sounds human. Research is under way to determine what is being said.",
+      "weight": 406
+    },
+    {
+      "id": 125,
+      "pokedexNumber": 125,
+      "name": "electabuzz",
+      "stats": [
+        65,
+        83,
+        57,
+        95,
+        85,
+        105
+      ],
+      "types": [
+        "electric"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/125.png",
+      "description": "It loves to feed on strong electricity. It occasionally appears around large power plants and so on.",
+      "weight": 300
+    },
+    {
+      "id": 126,
+      "pokedexNumber": 126,
+      "name": "magmar",
+      "stats": [
+        65,
+        95,
+        57,
+        100,
+        85,
+        93
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/126.png",
+      "description": "Found near the mouth of a volcano. This fire-breather’s body temperature is nearly 2,200 degrees Fahrenheit.",
+      "weight": 445
+    },
+    {
+      "id": 127,
+      "pokedexNumber": 127,
+      "name": "pinsir",
+      "stats": [
+        65,
+        125,
+        100,
+        55,
+        70,
+        85
+      ],
+      "types": [
+        "bug"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/127.png",
+      "description": "Its two long pincer horns are powerful. Once they grip an enemy, they won’t release until the foe is torn.",
+      "weight": 550
+    },
+    {
+      "id": 128,
+      "pokedexNumber": 128,
+      "name": "tauros",
+      "stats": [
+        75,
+        100,
+        95,
+        40,
+        70,
+        110
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/128.png",
+      "description": "When it is about to TACKLE, it whips its body repeatedly with its three long tails.",
+      "weight": 884
+    },
+    {
+      "id": 129,
+      "pokedexNumber": 129,
+      "name": "magikarp",
+      "stats": [
+        20,
+        10,
+        55,
+        15,
+        20,
+        80
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/129.png",
+      "description": "It is virtually worthless in terms of both power and speed. It is the most weak and pathetic POKéMON in the world.",
+      "weight": 100
+    },
+    {
+      "id": 130,
+      "pokedexNumber": 130,
+      "name": "gyarados",
+      "stats": [
+        95,
+        125,
+        79,
+        60,
+        100,
+        81
+      ],
+      "types": [
+        "water",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/130.png",
+      "description": "It has an extremely aggressive nature. The HYPER BEAM it shoots from its mouth totally incinerates all targets.",
+      "weight": 2350
+    },
+    {
+      "id": 131,
+      "pokedexNumber": 131,
+      "name": "lapras",
+      "stats": [
+        130,
+        85,
+        80,
+        85,
+        95,
+        60
+      ],
+      "types": [
+        "water",
+        "ice"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/131.png",
+      "description": "Its high intelligence enables it to understand human speech. It likes to ferry people on its back.",
+      "weight": 2200
+    },
+    {
+      "id": 132,
+      "pokedexNumber": 132,
+      "name": "ditto",
+      "stats": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png",
+      "description": "It can freely recombine its own cellular structure to transform into other life- forms.",
+      "weight": 40
+    },
+    {
+      "id": 133,
+      "pokedexNumber": 133,
+      "name": "eevee",
+      "stats": [
+        55,
+        55,
+        50,
+        45,
+        65,
+        55
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png",
+      "description": "An extremely rare POKéMON that may evolve in a number of different ways depending on stimuli.",
+      "weight": 65
+    },
+    {
+      "id": 134,
+      "pokedexNumber": 134,
+      "name": "vaporeon",
+      "stats": [
+        130,
+        65,
+        60,
+        110,
+        95,
+        65
+      ],
+      "types": [
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/134.png",
+      "description": "Its body’s cellular structure is similar to the molecular composition of water. It can melt invisibly in water.",
+      "weight": 290
+    },
+    {
+      "id": 135,
+      "pokedexNumber": 135,
+      "name": "jolteon",
+      "stats": [
+        65,
+        65,
+        60,
+        110,
+        95,
+        130
+      ],
+      "types": [
+        "electric"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/135.png",
+      "description": "If it is angered or startled, the fur all over its body bristles like sharp needles that pierce foes.",
+      "weight": 245
+    },
+    {
+      "id": 136,
+      "pokedexNumber": 136,
+      "name": "flareon",
+      "stats": [
+        65,
+        130,
+        60,
+        95,
+        110,
+        65
+      ],
+      "types": [
+        "fire"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/136.png",
+      "description": "It has a flame bag inside its body. After inhaling deeply, it blows out flames of nearly 3,100 degrees Fahrenheit.",
+      "weight": 250
+    },
+    {
+      "id": 137,
+      "pokedexNumber": 137,
+      "name": "porygon",
+      "stats": [
+        65,
+        60,
+        70,
+        85,
+        75,
+        40
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/137.png",
+      "description": "Using the most advanced technologies, scientists finally succeeded in making the first artificial POKéMON.",
+      "weight": 365
+    },
+    {
+      "id": 138,
+      "pokedexNumber": 138,
+      "name": "omanyte",
+      "stats": [
+        35,
+        40,
+        100,
+        90,
+        55,
+        35
+      ],
+      "types": [
+        "rock",
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/138.png",
+      "description": "A prehistoric POKéMON that lived in the primordial sea, it swims by twisting its 10 tentacles about.",
+      "weight": 75
+    },
+    {
+      "id": 139,
+      "pokedexNumber": 139,
+      "name": "omastar",
+      "stats": [
+        70,
+        60,
+        125,
+        115,
+        70,
+        55
+      ],
+      "types": [
+        "rock",
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/139.png",
+      "description": "Its tentacles are highly developed as if they are hands and feet. As soon as it ensnares prey, it bites.",
+      "weight": 350
+    },
+    {
+      "id": 140,
+      "pokedexNumber": 140,
+      "name": "kabuto",
+      "stats": [
+        30,
+        80,
+        90,
+        55,
+        45,
+        55
+      ],
+      "types": [
+        "rock",
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/140.png",
+      "description": "This POKéMON was regenerated from the fossil of an ancient creature. It protects itself with a hard shell.",
+      "weight": 115
+    },
+    {
+      "id": 141,
+      "pokedexNumber": 141,
+      "name": "kabutops",
+      "stats": [
+        60,
+        115,
+        105,
+        65,
+        70,
+        80
+      ],
+      "types": [
+        "rock",
+        "water"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/141.png",
+      "description": "It swims freely through water. It catches prey with its scythe-like arms and drains the victim’s fluids.",
+      "weight": 405
+    },
+    {
+      "id": 142,
+      "pokedexNumber": 142,
+      "name": "aerodactyl",
+      "stats": [
+        80,
+        105,
+        65,
+        60,
+        75,
+        130
+      ],
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/142.png",
+      "description": "It was regenerated from a dinosaur’s genetic matter that was found in amber. It flies with high-pitched cries.",
+      "weight": 590
+    },
+    {
+      "id": 143,
+      "pokedexNumber": 143,
+      "name": "snorlax",
+      "stats": [
+        160,
+        110,
+        65,
+        65,
+        110,
+        30
+      ],
+      "types": [
+        "normal"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png",
+      "description": "It is not satisfied unless it eats over 880 pounds of food every day. When it is done eating, it goes promptly to sleep.",
+      "weight": 4600
+    },
+    {
+      "id": 144,
+      "pokedexNumber": 144,
+      "name": "articuno",
+      "stats": [
+        90,
+        85,
+        100,
+        95,
+        125,
+        85
+      ],
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png",
+      "description": "One of the legendary bird POKéMON. With its long tail trailing behind, its flying form is magnificent.",
+      "weight": 554
+    },
+    {
+      "id": 145,
+      "pokedexNumber": 145,
+      "name": "zapdos",
+      "stats": [
+        90,
+        90,
+        85,
+        125,
+        90,
+        100
+      ],
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png",
+      "description": "One of the legendary bird POKéMON. While it is flying, it makes crackling and snapping sounds.",
+      "weight": 526
+    },
+    {
+      "id": 146,
+      "pokedexNumber": 146,
+      "name": "moltres",
+      "stats": [
+        90,
+        100,
+        90,
+        125,
+        85,
+        90
+      ],
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/146.png",
+      "description": "One of the legendary bird POKéMON. Those seeing it are overwhelmed by its orange wings that seem to be on fire.",
+      "weight": 600
+    },
+    {
+      "id": 147,
+      "pokedexNumber": 147,
+      "name": "dratini",
+      "stats": [
+        41,
+        64,
+        45,
+        50,
+        50,
+        50
+      ],
+      "types": [
+        "dragon"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/147.png",
+      "description": "Even the young can exceed 6.5 feet in length. It grows larger by repeatedly shedding skin.",
+      "weight": 33
+    },
+    {
+      "id": 148,
+      "pokedexNumber": 148,
+      "name": "dragonair",
+      "stats": [
+        61,
+        84,
+        65,
+        70,
+        70,
+        70
+      ],
+      "types": [
+        "dragon"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/148.png",
+      "description": "It is said to live in seas and lakes. Even though it has no wings, it has been seen flying occasionally.",
+      "weight": 165
+    },
+    {
+      "id": 149,
+      "pokedexNumber": 149,
+      "name": "dragonite",
+      "stats": [
+        91,
+        134,
+        95,
+        100,
+        100,
+        80
+      ],
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/149.png",
+      "description": "It can fly in spite of its big and bulky physique. It circles the globe in just 16 hours.",
+      "weight": 2100
+    },
+    {
+      "id": 150,
+      "pokedexNumber": 150,
+      "name": "mewtwo",
+      "stats": [
+        106,
+        110,
+        90,
+        154,
+        90,
+        130
+      ],
+      "types": [
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png",
+      "description": "A POKéMON whose genetic code was repeatedly recombined for research. It turned vicious as a result.",
+      "weight": 1220
+    },
+    {
+      "id": 151,
+      "pokedexNumber": 151,
+      "name": "mew",
+      "stats": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "types": [
+        "psychic"
+      ],
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png",
+      "description": "A POKéMON of South America that was thought to have been extinct. It is very intelligent and learns any move.",
+      "weight": 40
+    }
+  ],
+  "pokemonsState": []
+}

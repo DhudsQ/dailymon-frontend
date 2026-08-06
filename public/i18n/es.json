@@ -16,5 +16,14 @@
     "title": "Página no encontrada",
     "content": "La ruta <strong>{{ invalid_path }}</strong> no es válida.",
     "go-home": "Ir al Inicio"
+  },
+  "pokedex": {
+    "title": "Tu Pokedex",
+    "search":{
+      "title": "Buscar Pokémon",
+      "placeholder": "Buscar por nombre o ID"
+    },
+    "notFound": "No se encontró ningún Pokémon.",
+    "weight": "Peso"
   }
 }

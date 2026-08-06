@@ -1,12 +1,15 @@
 import { BaseAssembler } from '../../shared/infrastructure/base-assembler';
 import { Pokemon } from '../domain/pokemon';
-import { PokemonResource, PokemonResponse } from './pokemons-response';
+import {PokemonResource, PokemonResponse} from './pokemons-response';
 
 
 export class PokemonAssembler implements BaseAssembler<Pokemon, PokemonResource, PokemonResponse>{
   toEntitiesFromResponse(response: PokemonResponse): Pokemon[] {
-    return response.pokemons.map(resource => this.toEntityFromResource(resource as PokemonResource));
+
+
+    return response.pokemons.map(pokemon => this.toEntityFromResource(pokemon));
   }
+
 
   toEntityFromResource(resource:PokemonResource):Pokemon{
     return new Pokemon(resource.id, resource.pokedexNumber, resource.name, resource.stats, resource.types, resource.pokemonSprite, resource.description, resource.weight);
