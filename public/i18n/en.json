@@ -16,6 +16,15 @@
     "title": "Page Not Found",
     "content": "The path <strong>{{ invalid_path }}</strong> is not valid.",
     "go-home": "Go Home"
+  },
+  "pokedex": {
+    "title": "Your Pokedex",
+    "search":{
+      "title": "Search Pokémon",
+      "placeholder": "Search by name or ID"
+    },
+    "notFound": "No Pokémon found.",
+    "weight": "Weight"
   }
 }
 

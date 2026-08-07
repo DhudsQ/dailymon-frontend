@@ -5,7 +5,7 @@ import { MatButton } from '@angular/material/button';
 
 @Component({
   selector: 'app-page-not-found',
-  imports: [TranslatePipe, MatButton],
+  imports: [TranslatePipe],
   templateUrl: './page-not-found.html',
   styleUrl: './page-not-found.css',
 })

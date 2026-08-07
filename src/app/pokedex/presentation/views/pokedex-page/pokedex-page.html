@@ -1,0 +1,163 @@
+
+<h1 style="text-align:center">{{'pokedex.title'|translate}}</h1>
+
+@if (isLoading()) {
+  <div class="loading-spinner">
+    <mat-spinner></mat-spinner>
+  </div>
+}
+
+<div class="container">
+  <div class="top-tools">
+    <mat-form-field appearance="outline">
+      <mat-label>{{'pokedex.search.title'|translate}}</mat-label>
+      <input matInput placeholder="{{'pokedex.search.placeholder'|translate}}" (input)="onSearchChange($any($event.target).value)">
+    </mat-form-field>
+    <!--
+    <button
+      mat-raised-button
+    [matMenuTriggerFor]="filterMenu">
+
+      <mat-icon>tune</mat-icon>
+      Filtros
+    </button>
+
+    <mat-menu #filterMenu="matMenu">
+      <div class="filter-menu" (click)="$event.stopPropagation()">
+        <h3>Ordenar por</h3>
+
+        <mat-radio-group>
+
+          <mat-radio-button value="id">
+            Número
+          </mat-radio-button>
+
+          <mat-radio-button value="name">
+            Nombre
+          </mat-radio-button>
+
+          <mat-radio-button value="weight">
+            Peso
+          </mat-radio-button>
+
+        </mat-radio-group>
+
+        <mat-divider></mat-divider>
+
+        <h3>Estado</h3>
+
+        <mat-checkbox>
+          Capturados
+        </mat-checkbox>
+
+        <mat-checkbox>
+          No capturados
+        </mat-checkbox>
+
+        <mat-divider></mat-divider>
+
+        <h3>Tipo</h3>
+
+        <div class="types-grid">
+
+          <mat-checkbox>Fire</mat-checkbox>
+          <mat-checkbox>Water</mat-checkbox>
+          <mat-checkbox>Grass</mat-checkbox>
+          <mat-checkbox>Electric</mat-checkbox>
+          <mat-checkbox>Ice</mat-checkbox>
+          <mat-checkbox>Dragon</mat-checkbox>
+          <mat-checkbox>Ghost</mat-checkbox>
+          <mat-checkbox>Steel</mat-checkbox>
+          <mat-checkbox>Flying</mat-checkbox>
+          <mat-checkbox>Poison</mat-checkbox>
+          <mat-checkbox>Ground</mat-checkbox>
+          <mat-checkbox>Bug</mat-checkbox>
+          <mat-checkbox>Rock</mat-checkbox>
+          <mat-checkbox>Psychic</mat-checkbox>
+          <mat-checkbox>Fighting</mat-checkbox>
+          <mat-checkbox>Normal</mat-checkbox>
+          <mat-checkbox>Dark</mat-checkbox>
+          <mat-checkbox>Fairy</mat-checkbox>
+        </div>
+
+
+        <mat-dialog-actions align="end">
+
+          <button mat-button mat-dialog-close>
+            Cancelar
+          </button>
+
+          <button mat-flat-button color="primary">
+            Aplicar
+          </button>
+
+        </mat-dialog-actions>
+
+      </div>
+
+    </mat-menu>
+    -->
+
+
+
+  </div>
+
+  <div class="grid-container">
+    @for (pokemon of paginatedPokemons(); track pokemon.id) {
+      <div class="grid-item" (click)="goToPokemon(pokemon.id)">
+        <div class="pokemon-title">
+          <p>#{{ fillZeros(pokemon.id) }}</p>
+          <h3 style="text-transform: capitalize">{{ pokemon.name }}</h3>
+        </div>
+        <img [src]="pokemon.pokemonSprite" alt="{{ pokemon.name }}">
+      </div>
+    } @empty {
+      <p class="empty-message">{{'pokedex.notFound'|translate}}</p>
+    }
+  </div>
+
+  <div class="pagination" style="align-self: end">
+
+    <button
+      class="arrow"
+      (click)="previousPage()"
+      [disabled]="pageIndex() === 0">
+
+      ❮
+
+    </button>
+
+    @for(item of visiblePages(); track $index){
+
+      @if(item.type === 'ellipsis'){
+
+        <span class="ellipsis">...</span>
+
+      } @else {
+
+        <button
+          class="page-button"
+          [class.active]="item.value === pageIndex() + 1"
+          (click)="goToPage(item.value)">
+
+          {{ item.value }}
+
+        </button>
+
+      }
+
+    }
+
+    <button
+      class="arrow"
+      (click)="nextPage()"
+      [disabled]="pageIndex() >= totalPages() - 1">
+
+      ❯
+
+    </button>
+
+  </div>
+</div>
+
+

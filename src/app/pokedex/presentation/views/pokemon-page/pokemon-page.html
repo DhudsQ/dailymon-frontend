@@ -1,0 +1,53 @@
+
+<div class="pokemon-page">
+
+  @if (pokemon(); as Pokemon){
+    <div class="left-section">
+      <button mat-flat-button (click)="goBack()">
+        <mat-icon style="margin: 0 ; font-size: 40px; width: auto" >arrow_back</mat-icon>
+      </button>
+      <img style="width: auto ;height: 100%;" [src]="Pokemon()?.pokemonSprite" alt="{{ Pokemon.name }}">
+
+    </div>
+    <div class="right-section">
+      <div class="pokemon-details">
+        <h1 style="color: white">#{{fillZeros(Pokemon()?.id??0)}} <span style="text-transform: capitalize">{{ Pokemon()?.name }}</span></h1>
+
+        <p> {{ Pokemon()?.description }}</p>
+        <p style="align-self: flex-start">{{'pokedex.weight'|translate}}: {{ Pokemon()?.weight }} kg</p>
+        <div class="extra-info">
+          <div class="stats">
+            @for (stat of statNames; track $index) {
+              <div class="stat">
+                <span class="label">{{ stat }}</span>
+
+                <div class="bar">
+                  <div
+                    class="fill"
+                    [style.width.%]="getStatPercentage(Pokemon()?.stats?.[$index] ?? 0)"
+                    [style.background-color]="getStatColor(Pokemon()?.stats?.[$index] ?? 0)">
+
+                  </div>
+                </div>
+                <span>{{ Pokemon()?.stats?.[$index] }}</span>
+              </div>
+
+            }
+          </div>
+          <div class="types">
+            <div class="type-icons">
+              @for (pokemonType of Pokemon()?.types; track pokemonType) {
+                <div class="type-container" [style.background-color]="TYPE_COLORS[pokemonType.toLowerCase()]">
+                  <img
+                    [src]="TYPE_ICONS[pokemonType.toLowerCase()]"
+                    [alt]="pokemonType">
+                  <span>{{ pokemonType }}</span>
+                </div>
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  }
+</div>
