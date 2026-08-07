@@ -104,12 +104,17 @@
 
   <div class="grid-container">
     @for (pokemon of paginatedPokemons(); track pokemon.id) {
-      <div class="grid-item" (click)="goToPokemon(pokemon.id)">
+      @let isCaptured= capturedPokemonIds().has(pokemon.id);
+      <div class="grid-item" [class.not-captured]="!isCaptured" (click)="goToPokemon(pokemon.id)">
         <div class="pokemon-title">
           <p>#{{ fillZeros(pokemon.id) }}</p>
-          <h3 style="text-transform: capitalize">{{ pokemon.name }}</h3>
+          @if (isCaptured) {
+            <h3 style="text-transform: capitalize">{{ pokemon.name }}</h3>
+          } @else {
+            <h3>???</h3>
+          }
         </div>
-        <img [src]="pokemon.pokemonSprite" alt="{{ pokemon.name }}">
+        <img [class.silhouette]="!isCaptured" [src]="pokemon.pokemonSprite" alt="{{ pokemon.name }}">
       </div>
     } @empty {
       <p class="empty-message">{{'pokedex.notFound'|translate}}</p>

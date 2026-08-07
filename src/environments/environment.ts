@@ -5,6 +5,6 @@
 export const environment = {
   production: true,
   platformProviderApiBaseUrl: 'http://localhost:3000/api/v1',
-  platformProviderPokemonsStateEndpointPath: '/pokemons-state',
+  platformProviderPokemonsStateEndpointPath: '/pokemonsState',
   platformProviderPokemonsEndpointPath: '/pokemons'
 };

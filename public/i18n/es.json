@@ -24,6 +24,8 @@
       "placeholder": "Buscar por nombre o ID"
     },
     "notFound": "No se encontró ningún Pokémon.",
-    "weight": "Peso"
+    "weight": "Peso",
+    "not-captured": "No Capturado",
+    "go-back": "Volver"
   }
 }

@@ -19,6 +19,7 @@ export class PokedexStore {
   readonly pokemonCount= computed(()=>this.pokemonSignal().length )
   readonly loading=this.loadingSignal.asReadonly();
 
+  readonly capturedPokemonIds= computed(()=>new Set(this.statesSignal().map(state=>state.pokemonId)))
   constructor(private pokedexApi: PokedexApi ){
     this.loadPokemonStates();
     this.loadPokemons();
