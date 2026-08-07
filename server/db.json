@@ -2937,5 +2937,18 @@
       "weight": 40
     }
   ],
-  "pokemonsState": []
+  "pokemonsState": [
+    {
+      "id": 1,
+      "pokemonId": 1,
+      "userId": 1,
+      "firstCaptured": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "pokemonId": 5,
+      "userId": 1,
+      "firstCaptured": "2023-01-01T00:00:00Z"
+    }
+  ]
 }

@@ -42,7 +42,7 @@ export class PokedexPage {
   protected searchTerm = signal('');
   protected pageIndex = signal(0);
   protected pageSize = signal(8);
-
+  protected capturedPokemonIds=this.store.capturedPokemonIds;
   protected filteredPokemons = computed(() => {
     const term = this.searchTerm().toLowerCase().trim();
     return this.store
@@ -134,6 +134,7 @@ export class PokedexPage {
   }
 
   protected goToPokemon(pokemonId: number) {
+    if (!this.capturedPokemonIds().has(pokemonId)) return; // no capturado → no navega
     this.router.navigate(['/pokedex/pokemon', pokemonId]);
   }
 

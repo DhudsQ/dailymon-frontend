@@ -121,3 +121,11 @@
   padding:0 4px;
   font-size:18px;
 }
+
+.grid-item.not-captured {
+  cursor: default;
+  opacity: .7;
+}
+.grid-item .silhouette   {
+  filter: brightness(0);
+}

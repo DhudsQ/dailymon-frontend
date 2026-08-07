@@ -76,6 +76,11 @@ export class PokemonPage {
   );
   private readonly router = inject(Router);
 
+
+  protected isCaptured = computed(() => {
+    const id=this.pokemonId();
+    return !!id && this.store.capturedPokemonIds().has(id);
+  });
   protected readonly pokemon = computed(() => {
     const id = this.pokemonId();
     return id ? this.store.getPokemonById(id) : undefined;
