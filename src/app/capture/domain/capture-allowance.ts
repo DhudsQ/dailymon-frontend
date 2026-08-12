@@ -2,8 +2,7 @@
 export class CaptureAllowance  {
   private _remainingCaptures:number;
   private _resetsAt: Date;
-  constructor(userId: number, remainingCaptures: number, resetsAt: Date) {
-    this._userId = userId;
+  constructor(remainingCaptures: number, resetsAt: Date) {
     this._remainingCaptures = remainingCaptures;
     this._resetsAt = resetsAt;
   }
