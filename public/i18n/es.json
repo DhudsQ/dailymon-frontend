@@ -12,6 +12,16 @@
     "pokedex": "Pokédex",
     "achievements": "Logros"
   },
+  "capture": {
+    "title": "Captura del Día",
+    "who-is-that-pokemon": "¿Quién es ese Pokémon?",
+    "start-capture": "Iniciar Captura",
+    "continue": "Continuar",
+    "wait-for-next": "Espera tu próxima captura",
+    "revealed": "¡Capturaste a {{ name }}!",
+    "captures-left": "Capturas restantes: {{ count }}",
+    "revelead": "¡Es un <strong>{{ name }}</strong>!"
+  },
   "page-not-found": {
     "title": "Página no encontrada",
     "content": "La ruta <strong>{{ invalid_path }}</strong> no es válida.",

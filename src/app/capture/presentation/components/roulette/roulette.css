@@ -1,0 +1,65 @@
+.roulette {
+  position: relative;
+
+  width: 500px;
+  height: 500px;
+
+  margin: 50px auto;
+}
+
+.wheel {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  border: 8px solid #000000;
+
+  transition: transform 5s cubic-bezier(0.83, 0, 0.17, 1);
+
+  transform-origin: center center;
+}
+
+
+.sector {
+  position: absolute;
+
+  inset: 0;
+
+  transform-origin: center center;
+
+  box-sizing: border-box;
+  border: #090909 solid 2px;
+}
+
+.sector img {
+  position: absolute;
+
+  left: 50%;
+  top: 25%;
+
+  width: 80px;
+  height: 80px;
+
+  transform: translate(-50%, -50%);
+
+  object-fit: contain;
+}
+
+.pointer {
+  position: absolute;
+
+  top: -25px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  z-index: 10;
+
+  font-size: 40px;
+
+  color: red;
+}

@@ -1,0 +1,44 @@
+<div class="capture-page">
+  <header class="capture-header">
+    <h1>{{ 'capture.title' | translate }}</h1>
+    <div class="header-info">
+      <span class="captures-left">
+        {{ 'capture.captures-left' | translate: { count: store.remainingCaptures() } }}
+      </span>
+      <app-clock [resetsAt]="store.resetsAt()" (timeUp)="onClockTimeUp()"></app-clock>
+    </div>
+  </header>
+
+  @if (phase() === 'waiting') {
+    <div class="waiting">
+      <p class="waiting-label">{{ 'capture.wait-for-next' | translate }}</p>
+    </div>
+  } @else if (phase() === 'preview') {
+    @if (silhouette(); as pokemon) {
+      <div class="preview">
+        <div class="silhouette">
+          <img [src]="pokemon.pokemonSprite" [alt]="pokemon.name">
+        </div>
+        <p style="font-size: large">{{ 'capture.who-is-that-pokemon' | translate }}</p>
+        <button class="action-button" (click)="startCapture()">{{ 'capture.start-capture' | translate }}</button>
+      </div>
+    }
+  } @else if (phase() === 'spinning') {
+    @if (store.roulette(); as roulette) {
+      <app-roulette
+        [pokemonPreviews]="roulette.pokemonPreviews"
+        [winnerId]="roulette.winnerId"
+        [autoSpin]="true"
+        (winnerSelected)="onWinnerSelected($event)"
+      ></app-roulette>
+    }
+  } @else if (phase() === 'reveal') {
+    @if (revealed(); as pokemon) {
+      <div class="reveal">
+        <img class="revealed-img" [src]="pokemon.pokemonSprite" [alt]="pokemon.name">
+        <p class="revealed-name">{{ 'capture.revealed' | translate: { name: pokemon.name } }}</p>
+        <button class="action-button" (click)="continue()">{{ 'capture.continue' | translate }}</button>
+      </div>
+    }
+  }
+</div>

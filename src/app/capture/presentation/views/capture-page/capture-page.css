@@ -1,0 +1,83 @@
+.capture-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.capture-header {
+  position: relative;
+  width: 100%;
+}
+
+.capture-header h1 {
+  width: 100%;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.header-info {
+  position: absolute;
+  top: 50%;
+  right: 0;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 10px 20px;
+
+  border: 5px solid #ef5350;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.captures-left {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.preview,
+.waiting,
+.reveal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex: 1;
+  text-align: center;
+}
+
+.silhouette img {
+  filter: brightness(0);
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.revealed-img {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+}
+
+.revealed-name {
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.waiting-label {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+
+
+.action-button:hover {
+  background: #c62828;
+}

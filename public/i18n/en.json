@@ -12,6 +12,16 @@
     "pokedex": "Pokedex",
     "achievements": "Achievements"
   },
+  "capture": {
+    "title": "Daily Capture",
+    "who-is-that-pokemon": "Who is that Pokémon?",
+    "start-capture": "Start Capture",
+    "continue": "Continue",
+    "wait-for-next": "Wait for your next capture",
+    "revealed": "You caught a {{ name }}!",
+    "captures-left": "Captures left: {{ count }}",
+    "revelead": "It's a <strong>{{ name }}</strong>!"
+  },
   "page-not-found": {
     "title": "Page Not Found",
     "content": "The path <strong>{{ invalid_path }}</strong> is not valid.",

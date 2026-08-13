@@ -1,0 +1,32 @@
+<div class="roulette">
+
+  <div
+    class="wheel"
+    [style.background]="wheelBackground()"
+    [style.transform]="'rotate(' + rotation() + 'deg)'"
+  >
+
+    @for (pokemon of pokemonPreviews(); track pokemon.id) {
+
+      <div
+        class="sector"
+        [style.transform]="'rotate(' + (($index + 0.5) * (360 / pokemonPreviews().length)) + 'deg)'"
+      >
+        <img
+          [src]="pokemon.pokemonSprite"
+          [alt]="pokemon.name"
+          [style.transform]="'translate(-50%, -50%) rotate(' + (-(($index + 0.5) * (360 / pokemonPreviews().length))) + 'deg)'"
+        >
+      </div>
+
+    }
+
+  </div>
+
+  <div class="pointer">
+    ▼
+  </div>
+
+</div>
+
+
