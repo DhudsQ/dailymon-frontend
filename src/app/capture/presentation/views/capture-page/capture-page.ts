@@ -4,6 +4,7 @@ import { Roulette } from '../../components/roulette/roulette';
 import { TranslatePipe } from '@ngx-translate/core';
 import { CaptureStore } from '../../../application/capture.store';
 import { PokemonPreview } from '../../../domain/pokemon-preview';
+import {Router} from "@angular/router";
 
 type Phase = 'preview' | 'spinning' | 'reveal' | 'waiting';
 
@@ -15,7 +16,7 @@ type Phase = 'preview' | 'spinning' | 'reveal' | 'waiting';
 })
 export class CapturePage {
   readonly store = inject(CaptureStore);
-
+  readonly router = inject(Router);
   protected phase = signal<Phase>('preview');
   protected revealed = signal<PokemonPreview | null>(null);
   protected silhouette = signal<PokemonPreview | null>(null);
@@ -73,5 +74,9 @@ export class CapturePage {
 
   protected onClockTimeUp() {
     this.store.refreshAllowance();
+  }
+
+  protected goToHistory(){
+    this.router.navigate(['/capture/history']);
   }
 }
