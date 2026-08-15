@@ -21,6 +21,7 @@ export class CaptureStore {
   readonly error = this.errorSignal.asReadonly();
   readonly loading = this.loadingSignal.asReadonly();
   readonly isSpinning = this.isSpinningSignal.asReadonly();
+  readonly remainingCaptures = computed(() => this.allowanceSignal()?.remainingCaptures ?? 0);
 
   readonly countdownSignal = computed(() => {
     this.tickSignal();
@@ -35,40 +36,29 @@ export class CaptureStore {
     const seconds = Math.floor((diff % 60000) / 1000);
     return `${hours}h ${minutes}m ${seconds}s`;
   });
-  readonly countdown = this.countdownSignal;
 
-  constructor(
-    private captureApi: CaptureApi,
-  ) {
+  constructor(private captureApi: CaptureApi) {
     this.loadAllowance();
     this.loadHistory();
-  }
-
-  private clockInterval: ReturnType<typeof setInterval> | undefined;
-
-  startClock(): void {
-    if (this.clockInterval) return;
-    this.clockInterval = setInterval(() => this.tickSignal.update(tick => tick + 1), 1000);
   }
 
   startRoulette(): void {
     this.loadingSignal.set(true);
     this.errorSignal.set(null);
-    this.captureApi.getRoulette().pipe(retry(2)).subscribe({
-      next: roulette => {
-        this.rouletteSignal.set(roulette);
-        this.isSpinningSignal.set(true);
-        this.loadingSignal.set(false);
-      },
-      error: err => {
-        this.errorSignal.set(this.formatError(err, 'Failed to load roulette'));
-        this.loadingSignal.set(false);
-      },
-    });
-  }
-
-  stopSpin(): void {
-    this.isSpinningSignal.set(false);
+    this.captureApi
+      .getRoulette()
+      .pipe(retry(2))
+      .subscribe({
+        next: (roulette) => {
+          this.rouletteSignal.set(roulette);
+          this.isSpinningSignal.set(true);
+          this.loadingSignal.set(false);
+        },
+        error: (err) => {
+          this.errorSignal.set(this.formatError(err, 'Failed to load roulette'));
+          this.loadingSignal.set(false);
+        },
+      });
   }
 
   refreshAllowance(): void {
@@ -81,46 +71,55 @@ export class CaptureStore {
 
     this.loadingSignal.set(true);
     this.errorSignal.set(null);
-    this.captureApi.capture(winnerId).pipe(retry(2)).subscribe({
-      next: () => {
-        this.rouletteSignal.set(null);
-        this.loadAllowance();
-        this.loadHistory();
-        this.loadingSignal.set(false);
-      },
-      error: err => {
-        this.errorSignal.set(this.formatError(err, 'Failed to capture pokemon'));
-        this.loadingSignal.set(false);
-      },
-    });
+    this.captureApi
+      .capture(winnerId)
+      .pipe(retry(2))
+      .subscribe({
+        next: () => {
+          this.rouletteSignal.set(null);
+          this.loadAllowance();
+          this.loadHistory();
+          this.loadingSignal.set(false);
+        },
+        error: (err) => {
+          this.errorSignal.set(this.formatError(err, 'Failed to capture pokemon'));
+          this.loadingSignal.set(false);
+        },
+      });
   }
 
   private loadAllowance(): void {
-    this.captureApi.getAllowance().pipe(retry(2)).subscribe({
-      next: allowance => this.allowanceSignal.set(allowance),
-      error: err => this.errorSignal.set(this.formatError(err, 'Failed to load allowance')),
-    });
+    this.captureApi
+      .getAllowance()
+      .pipe(retry(2))
+      .subscribe({
+        next: (allowance) => this.allowanceSignal.set(allowance),
+        error: (err) => this.errorSignal.set(this.formatError(err, 'Failed to load allowance')),
+      });
   }
-
-  readonly remainingCaptures = computed(() => this.allowanceSignal()?.remainingCaptures ?? 0);
 
   private loadHistory(): void {
     this.loadingSignal.set(true);
-    this.captureApi.getHistory().pipe(retry(2)).subscribe({
-      next: history => {
-        this.historySignal.set(history);
-        this.loadingSignal.set(false);
-      },
-      error: err => {
-        this.errorSignal.set(this.formatError(err, 'Failed to load history'));
-        this.loadingSignal.set(false);
-      },
-    });
+    this.captureApi
+      .getHistory()
+      .pipe()
+      .subscribe({
+        next: (history) => {
+          this.historySignal.set(history);
+          this.loadingSignal.set(false);
+        },
+        error: (err) => {
+          this.errorSignal.set(this.formatError(err, 'Failed to load history'));
+          this.loadingSignal.set(false);
+        },
+      });
   }
 
   private formatError(error: any, fallback: string): string {
     if (error instanceof Error)
-      return error.message.includes('Resource not found') ? `${fallback}: Not found` : error.message;
+      return error.message.includes('Resource not found')
+        ? `${fallback}: Not found`
+        : error.message;
     return fallback;
   }
 

@@ -4,7 +4,7 @@ import { Roulette } from '../../components/roulette/roulette';
 import { TranslatePipe } from '@ngx-translate/core';
 import { CaptureStore } from '../../../application/capture.store';
 import { PokemonPreview } from '../../../domain/pokemon-preview';
-import {Router} from "@angular/router";
+import { Router } from '@angular/router';
 
 type Phase = 'preview' | 'spinning' | 'reveal' | 'waiting';
 
@@ -22,8 +22,6 @@ export class CapturePage {
   protected silhouette = signal<PokemonPreview | null>(null);
 
   constructor() {
-    this.store.startClock();
-
     effect(() => {
       const allowance = this.store.allowance();
       if (!allowance) return;
@@ -45,8 +43,6 @@ export class CapturePage {
         this.silhouette.set(random);
       }
     });
-
-    this.store.startRoulette();
   }
 
   protected startCapture() {
@@ -55,8 +51,7 @@ export class CapturePage {
   }
 
   protected onWinnerSelected(winnerId: number) {
-    const winner =
-      this.store.roulette()?.pokemonPreviews.find(p => p.id === winnerId) ?? null;
+    const winner = this.store.roulette()?.pokemonPreviews.find((p) => p.id === winnerId) ?? null;
     this.revealed.set(winner);
     this.store.captureWinner();
     this.phase.set('reveal');
@@ -76,7 +71,7 @@ export class CapturePage {
     this.store.refreshAllowance();
   }
 
-  protected goToHistory(){
+  protected goToHistory() {
     this.router.navigate(['/capture/history']);
   }
 }

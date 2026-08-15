@@ -1,9 +1,8 @@
-import {BaseEntity} from '../../shared/domain/model/base-entity';
-
+import { BaseEntity } from '../../shared/domain/model/base-entity';
 
 export class Capture implements BaseEntity {
   private _id: number;
-  private _pokemonId: number
+  private _pokemonId: number;
   private _capturedAt: Date;
 
   constructor(id: number, pokemonId: number, capturedAt: Date) {
@@ -16,17 +15,11 @@ export class Capture implements BaseEntity {
     return this._id;
   }
 
-
-
   get pokemonId(): number {
     return this._pokemonId;
   }
 
-
-
   get capturedAt(): Date {
     return this._capturedAt;
   }
-
-
 }

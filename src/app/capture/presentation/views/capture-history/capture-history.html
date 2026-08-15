@@ -1,14 +1,17 @@
 <div>
   <h1 class="history-title">{{ 'capture-history.title' | translate }}</h1>
   <div class="history">
-    @for (capture of captureHistory(); track $index) {
+    @for (capture of captureHistory(); track capture.pokemon.id + '-' + capture.capturedAt) {
       <div class="capture-item">
         <div class="capture-card">
           <div class="capture-number">{{ $index + 1 }}</div>
           <div class="capture-content">
-            <img src="{{capture.pokemon.pokemonSprite}}">
+            <img src="{{ capture.pokemon.pokemonSprite }}" />
             <div class="capture-info">
-              <p>#{{ fillZeros(capture.pokemon.id) }} <span style="text-transform: capitalize;">{{ capture.pokemon.name }}</span></p>
+              <p>
+                #{{ fillZeros(capture.pokemon.id) }}
+                <span style="text-transform: capitalize">{{ capture.pokemon.name }}</span>
+              </p>
               <p>{{ formatDate(capture.capturedAt) }}</p>
             </div>
           </div>
@@ -16,6 +19,4 @@
       </div>
     }
   </div>
-
-
 </div>

@@ -6,7 +6,7 @@ export class CaptureHistoryAssembler {
   private readonly pokemonPreviewAssembler = new PokemonPreviewAssembler();
 
   toEntitiesFromResources(resources: CaptureHistoryResource[]): CaptureHistory[] {
-    return resources.map(resource => this.toEntityFromResource(resource));
+    return resources.map((resource) => this.toEntityFromResource(resource));
   }
 
   toEntityFromResource(resource: CaptureHistoryResource): CaptureHistory {

@@ -1,6 +1,6 @@
 import { BaseEntity } from '../../shared/domain/model/base-entity';
 
-export class PokemonPreview implements BaseEntity{
+export class PokemonPreview implements BaseEntity {
   private _id: number;
   private _name: string;
   private _pokemonSprite: string;
@@ -9,7 +9,6 @@ export class PokemonPreview implements BaseEntity{
     this._name = name;
     this._pokemonSprite = pokemonSprite;
   }
-
 
   get id(): number {
     return this._id;

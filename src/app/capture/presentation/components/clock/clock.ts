@@ -7,14 +7,14 @@ import { Component, computed, input, output, signal } from '@angular/core';
   styleUrl: './clock.css',
 })
 export class Clock {
-  resetsAt= input<Date>();
-  protected timeUp= output<void>();
-  protected now=signal(new Date());
-  protected remainingTime= computed(()=>{
-    const resetsAt= this.resetsAt();
+  resetsAt = input<Date>();
+  protected timeUp = output<void>();
+  protected now = signal(new Date());
+  protected remainingTime = computed(() => {
+    const resetsAt = this.resetsAt();
     if (!resetsAt) return '--:--:--';
-    const now= this.now();
-    const timeLeft= resetsAt.getTime() - now.getTime();
+    const now = this.now();
+    const timeLeft = resetsAt.getTime() - now.getTime();
     if (timeLeft <= 0) {
       return '00:00:00';
     }
@@ -27,26 +27,32 @@ export class Clock {
     return `${hours.toString().padStart(2, '0')}:${minutes
       .toString()
       .padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
-  })
+  });
 
   private intervalId?: ReturnType<typeof setInterval>;
+  private previousResetsAt?: number;
+  private emitted = false;
 
   constructor() {
-    this.intervalId= setInterval(()=>this.tick(),1000);
+    this.intervalId = setInterval(() => this.tick(), 1000);
   }
 
-  tick(){
+  private tick() {
     this.now.set(new Date());
-    const resetsAt = this.resetsAt();
-    if (resetsAt && this.now().getTime() >= resetsAt.getTime()) {
-      this.timeUp.emit();
-      this.ngOnDestroy();
+
+    const resetTime = this.resetsAt()?.getTime();
+    if (resetTime !== undefined && this.previousResetsAt !== resetTime) {
+      this.previousResetsAt = resetTime;
+      this.emitted = false;
     }
 
+    if (resetTime !== undefined && this.now().getTime() >= resetTime && !this.emitted) {
+      this.emitted = true;
+      this.timeUp.emit();
+    }
   }
 
   ngOnDestroy() {
     if (this.intervalId) clearInterval(this.intervalId);
   }
-
 }

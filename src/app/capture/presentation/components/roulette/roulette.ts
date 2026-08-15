@@ -1,4 +1,13 @@
-import { Component, effect, HostListener, input, output, signal } from '@angular/core';
+import {
+  afterNextRender,
+  Component,
+  computed,
+  effect,
+  HostListener,
+  input,
+  output,
+  signal,
+} from '@angular/core';
 import { PokemonPreview } from '../../../domain/pokemon-preview';
 
 @Component({
@@ -25,7 +34,7 @@ export class Roulette {
       const winnerId = this.winnerId();
       if (this.autoSpin() && !this.spun && pokemons.length > 0 && winnerId !== undefined) {
         this.spun = true;
-        setTimeout(() => this.spin(), 0);
+        afterNextRender(() => this.spin());
       }
     });
   }
@@ -38,7 +47,7 @@ export class Roulette {
       return;
     }
 
-    const index = pokemons.findIndex(p => p.id === winnerId);
+    const index = pokemons.findIndex((p) => p.id === winnerId);
 
     if (index === -1) {
       return;
@@ -50,15 +59,11 @@ export class Roulette {
     // Varias vueltas + centro del sector ganador apuntando arriba
     const showSpins = 6;
 
-    const target =
-      showSpins * 360 +
-      360 -
-      (index * sectorAngle + sectorAngle / 2);
+    const target = showSpins * 360 + 360 - (index * sectorAngle + sectorAngle / 2);
 
     this.isSpinning.set(true);
     this.rotation.set(target);
   }
-
 
   @HostListener('transitionend', ['$event'])
   onTransitionEnd(e: TransitionEvent) {
@@ -85,7 +90,7 @@ export class Roulette {
     return color;
   }
 
-  wheelBackground() {
+  readonly wheelBackground = computed(() => {
     const pokemons = this.pokemonPreviews();
     const count = pokemons.length;
     const angle = 360 / count;
@@ -97,5 +102,5 @@ export class Roulette {
     }
 
     return `conic-gradient(${stops.slice(0, -2)})`;
-  }
+  });
 }

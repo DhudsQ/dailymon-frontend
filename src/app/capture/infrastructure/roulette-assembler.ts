@@ -6,7 +6,9 @@ export class RouletteAssembler {
   private readonly pokemonPreviewAssembler = new PokemonPreviewAssembler();
 
   toEntityFromResource(resource: RouletteResource): Roulette {
-    const pokemonPreviews = resource.pokemonPreviews.map(p => this.pokemonPreviewAssembler.toEntityFromResource(p));
+    const pokemonPreviews = resource.pokemonPreviews.map((p) =>
+      this.pokemonPreviewAssembler.toEntityFromResource(p),
+    );
     return new Roulette(resource.winnerId, pokemonPreviews);
   }
 }

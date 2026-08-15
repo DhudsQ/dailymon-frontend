@@ -1,4 +1,4 @@
-.history-title{
+.history-title {
   text-align: center;
   margin-top: 20px;
   margin-bottom: 20px;
@@ -27,13 +27,11 @@
 
   border: 3px solid #000000;
   border-radius: 10px;
-  background-color: #2C7392;
+  background-color: #2c7392;
   color: white;
 
   overflow: hidden;
 }
-
-
 
 .capture-number {
   width: 60px;
@@ -74,7 +72,6 @@
   min-width: 0;
   overflow: hidden;
 }
-
 
 .capture-info p {
   margin: 5px 0;

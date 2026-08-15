@@ -10,7 +10,12 @@ import { CaptureAssembler } from './capture-assembler';
 import { CaptureAllowanceAssembler } from './capture-allowance-assembler';
 import { CaptureHistoryAssembler } from './capture-history-assembler';
 import { RouletteAssembler } from './roulette-assembler';
-import { CaptureResource, CaptureAllowanceResource, CaptureHistoryResource, RouletteResource } from './captures-response';
+import {
+  CaptureResource,
+  CaptureAllowanceResource,
+  CaptureHistoryResource,
+  RouletteResource,
+} from './captures-response';
 
 @Injectable({ providedIn: 'root' })
 export class CaptureApi {
@@ -25,29 +30,29 @@ export class CaptureApi {
 
   getRoulette(): Observable<Roulette> {
     const url = `${this.baseUrl}${environment.platformProviderRouletteEndpointPath}`;
-    return this.http.get<RouletteResource>(url).pipe(
-      map(resource => this.rouletteAssembler.toEntityFromResource(resource)),
-    );
+    return this.http
+      .get<RouletteResource>(url)
+      .pipe(map((resource) => this.rouletteAssembler.toEntityFromResource(resource)));
   }
 
   getHistory(): Observable<CaptureHistory[]> {
     const url = `${this.baseUrl}${environment.platformProviderCapturesHistoryEndpointPath}`;
-    return this.http.get<CaptureHistoryResource[]>(url).pipe(
-      map(resources => this.historyAssembler.toEntitiesFromResources(resources)),
-    );
+    return this.http
+      .get<CaptureHistoryResource[]>(url)
+      .pipe(map((resources) => this.historyAssembler.toEntitiesFromResources(resources)));
   }
 
   capture(pokemonId: number): Observable<Capture> {
     const url = `${this.baseUrl}${environment.platformProviderCapturesEndpointPath}`;
-    return this.http.post<CaptureResource>(url, { pokemonId }).pipe(
-      map(resource => this.captureAssembler.toEntityFromResource(resource)),
-    );
+    return this.http
+      .post<CaptureResource>(url, { pokemonId })
+      .pipe(map((resource) => this.captureAssembler.toEntityFromResource(resource)));
   }
 
   getAllowance(): Observable<CaptureAllowance> {
     const url = `${this.baseUrl}${environment.platformProviderAllowanceEndpointPath}`;
-    return this.http.get<CaptureAllowanceResource>(url).pipe(
-      map(resource => this.allowanceAssembler.toEntityFromResource(resource)),
-    );
+    return this.http
+      .get<CaptureAllowanceResource>(url)
+      .pipe(map((resource) => this.allowanceAssembler.toEntityFromResource(resource)));
   }
 }

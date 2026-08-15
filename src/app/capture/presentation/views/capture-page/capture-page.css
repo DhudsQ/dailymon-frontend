@@ -76,17 +76,15 @@
   font-weight: bold;
 }
 
-
-
 .action-button:hover {
   background: #c62828;
 }
 
-.history-button{
+.history-button {
   background-color: transparent;
-  color:black;
-  padding:0;
-  margin:0;
+  color: black;
+  padding: 0;
+  margin: 0;
   border: none;
   cursor: pointer;
   align-self: flex-start;
@@ -96,7 +94,7 @@
   transition: transform 0.2s ease;
 }
 
-.history-button:hover{
+.history-button:hover {
   color: #c62828;
   text-decoration: underline;
   cursor: pointer;
