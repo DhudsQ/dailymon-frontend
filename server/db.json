@@ -2950,5 +2950,249 @@
       "userId": 1,
       "firstCaptured": "2023-01-01T00:00:00Z"
     }
-  ]
+  ],
+  "previews": [
+    {
+      "id": 1,
+      "name": "bulbasaur",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+    },
+    {
+      "id": 4,
+      "name": "charmander",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png"
+    },
+    {
+      "id": 7,
+      "name": "squirtle",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png"
+    },
+    {
+      "id": 10,
+      "name": "caterpie",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png"
+    },
+    {
+      "id": 13,
+      "name": "weedle",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png"
+    },
+    {
+      "id": 16,
+      "name": "pidgey",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png"
+    },
+    {
+      "id": 19,
+      "name": "rattata",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png"
+    },
+    {
+      "id": 25,
+      "name": "pikachu",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+    },
+    {
+      "id": 27,
+      "name": "sandshrew",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/27.png"
+    },
+    {
+      "id": 35,
+      "name": "clefairy",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png"
+    },
+    {
+      "id": 37,
+      "name": "vulpix",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png"
+    },
+    {
+      "id": 39,
+      "name": "jigglypuff",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png"
+    },
+    {
+      "id": 41,
+      "name": "zubat",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png"
+    },
+    {
+      "id": 54,
+      "name": "psyduck",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png"
+    },
+    {
+      "id": 58,
+      "name": "growlithe",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png"
+    },
+    {
+      "id": 63,
+      "name": "abra",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png"
+    },
+    {
+      "id": 68,
+      "name": "machamp",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png"
+    },
+    {
+      "id": 74,
+      "name": "geodude",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/74.png"
+    },
+    {
+      "id": 81,
+      "name": "magnemite",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/81.png"
+    },
+    {
+      "id": 92,
+      "name": "gastly",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png"
+    },
+    {
+      "id": 94,
+      "name": "gengar",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png"
+    },
+    {
+      "id": 95,
+      "name": "onix",
+      "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png"
+    }
+  ],
+  "history": [
+    {
+      "pokemon": {
+        "id": 25,
+        "name": "pikachu",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+      },
+      "capturedAt": "2026-08-10T14:32:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 94,
+        "name": "gengar",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png"
+      },
+      "capturedAt": "2026-08-09T18:15:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 6,
+        "name": "charizard",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png"
+      },
+      "capturedAt": "2026-08-08T21:47:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 54,
+        "name": "psyduck",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png"
+      },
+      "capturedAt": "2026-08-07T12:20:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 7,
+        "name": "squirtle",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png"
+      },
+      "capturedAt": "2026-08-06T16:05:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 37,
+        "name": "vulpix",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png"
+      },
+      "capturedAt": "2026-08-05T19:33:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 68,
+        "name": "machamp",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png"
+      },
+      "capturedAt": "2026-08-04T10:11:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 1,
+        "name": "bulbasaur",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+      },
+      "capturedAt": "2026-08-03T15:42:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 95,
+        "name": "onix",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png"
+      },
+      "capturedAt": "2026-08-02T22:18:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 58,
+        "name": "growlithe",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png"
+      },
+      "capturedAt": "2026-08-01T09:27:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 65,
+        "name": "alakazam",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png"
+      },
+      "capturedAt": "2026-07-31T17:54:00Z"
+    },
+    {
+      "pokemon": {
+        "id": 39,
+        "name": "jigglypuff",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png"
+      },
+      "capturedAt": "2026-07-30T13:08:00Z"
+    }
+  ],
+  "allowance": {
+    "remainingCaptures": 5,
+    "resetsAt": "2026-08-15T00:00:00Z"
+  },
+  "roulette": {
+    "winnerId": 25,
+    "pokemonPreviews": [
+      {
+        "id": 25,
+        "name": "pikachu",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+      },
+      {
+        "id": 4,
+        "name": "charmander",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png"
+      },
+      {
+        "id": 7,
+        "name": "squirtle",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png"
+      },
+      {
+        "id": 1,
+        "name": "bulbasaur",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+      },
+      {
+        "id": 92,
+        "name": "gastly",
+        "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png"
+      }
+    ]
+  }
 }
