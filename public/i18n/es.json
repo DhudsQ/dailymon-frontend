@@ -20,7 +20,8 @@
     "wait-for-next": "Espera tu próxima captura",
     "revealed": "¡Capturaste a {{ name }}!",
     "captures-left": "Capturas restantes: {{ count }}",
-    "revelead": "¡Es un <strong>{{ name }}</strong>!"
+    "revelead": "¡Es un <strong>{{ name }}</strong>!",
+    "history-title": "Historial de Capturas"
   },
   "page-not-found": {
     "title": "Página no encontrada",
