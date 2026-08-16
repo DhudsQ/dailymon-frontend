@@ -11,5 +11,7 @@ export const environment = {
   platformProviderAllowanceEndpointPath: '/allowance',
   platformProviderCapturesHistoryEndpointPath: '/history',
   platformProviderPokemonPreviewsEndpointPath: '/previews',
-  platformProviderRouletteEndpointPath: '/roulette'
+  platformProviderRouletteEndpointPath: '/roulette',
+  platformProviderAchievementsEndpointPath: '/achievements',
+  platformProviderUnlockedAchievementsEndpointPath: '/unlockedAchievements'
 };
