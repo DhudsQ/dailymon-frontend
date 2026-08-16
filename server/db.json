@@ -3194,5 +3194,39 @@
         "pokemonSprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png"
       }
     ]
-  }
+  },
+  "achievements": [
+    {
+      "id": 1,
+      "title": "First Capture",
+      "description": "Capture your first Pokémon"
+    },
+    {
+      "id": 2,
+      "title": "Collector",
+      "description": "Capture 10 different Pokémon"
+    },
+    {
+      "id": 3,
+      "title": "Master Collector",
+      "description": "Capture 50 different Pokémon"
+    },
+    {
+      "id": 4,
+      "title": "Pokédex Completionist",
+      "description": "Capture all Pokémon in the Pokédex"
+    }
+  ],
+  "unlockedAchievements": [
+    {
+      "id": 1,
+      "achievementId": 2,
+      "unlockedAt": "2026-08-10T14:32:00Z"
+    },
+    {
+      "id": 2,
+      "achievementId": 3,
+      "unlockedAt": "2026-08-09T18:15:00Z"
+    }
+  ]
 }
