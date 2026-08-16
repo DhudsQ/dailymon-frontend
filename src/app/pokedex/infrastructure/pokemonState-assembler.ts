@@ -12,7 +12,6 @@ export class PokemonStateAssembler implements BaseAssembler<
     return new PokemonState(
       resource.id,
       resource.pokemonId,
-      resource.userId,
       resource.firstCaptured,
     );
   }
@@ -21,7 +20,6 @@ export class PokemonStateAssembler implements BaseAssembler<
     return {
       id: entity.id,
       pokemonId: entity.pokemonId,
-      userId: entity.userId,
       firstCaptured: entity.firstCaptured,
     };
   }

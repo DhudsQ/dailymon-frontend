@@ -4,13 +4,11 @@ import { BaseEntity } from '../../shared/domain/model/base-entity';
 export class PokemonState implements BaseEntity{
   private _id: number;
   private _pokemonId: number;
-  private _userId: number;
   private _firstCaptured: Date;
 
-  constructor(id: number, pokemonId: number, userId: number, firstCaptured: Date) {
+  constructor(id: number, pokemonId: number, firstCaptured: Date) {
     this._id = id;
     this._pokemonId = pokemonId;
-    this._userId = userId;
     this._firstCaptured = firstCaptured;
   }
 
@@ -31,13 +29,6 @@ export class PokemonState implements BaseEntity{
     this._pokemonId = value;
   }
 
-  get userId(): number {
-    return this._userId;
-  }
-
-  set userId(value: number) {
-    this._userId = value;
-  }
 
   get firstCaptured(): Date {
     return this._firstCaptured;
