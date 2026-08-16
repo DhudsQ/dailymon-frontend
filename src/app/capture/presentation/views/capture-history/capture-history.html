@@ -1,6 +1,7 @@
 <div>
-  <h1 class="history-title">{{ 'capture-history.title' | translate }}</h1>
+  <h1 class="history-title">{{ 'capture.history-title' | translate }}</h1>
   <div class="history">
+
     @for (capture of captureHistory(); track capture.pokemon.id + '-' + capture.capturedAt) {
       <div class="capture-item">
         <div class="capture-card">
