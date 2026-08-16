@@ -1,5 +1,4 @@
 import {
-  afterNextRender,
   Component,
   computed,
   effect,
@@ -34,7 +33,7 @@ export class Roulette {
       const winnerId = this.winnerId();
       if (this.autoSpin() && !this.spun && pokemons.length > 0 && winnerId !== undefined) {
         this.spun = true;
-        afterNextRender(() => this.spin());
+        setTimeout(() => this.spin(), 0);
       }
     });
   }
