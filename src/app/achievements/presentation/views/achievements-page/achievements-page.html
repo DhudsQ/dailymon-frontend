@@ -1,0 +1,31 @@
+
+<div class="achievements-page">
+  <h1>Your Achievements</h1>
+  <div class="achievement-info">
+    <p>Total Achievements: {{ store.achievementsCount() }}</p>
+    <p>Unlocked Achievements: {{ store.unlockedCount() }}</p>
+  </div>
+  <div class="achievements-list">
+    @for(achievement of achievements(); track achievement.id){
+      @let isUnlocked= unlockedAchievementsIds().has(achievement.id);
+      <div class="achievement-card" [class.unlocked]="isUnlocked">
+
+        @if (isUnlocked) {
+          <img src="assets/medal.png" alt="Achievement Medal" class="medal">
+
+          <div class="achievement-content">
+            <h2><span class="badge">#{{ fillZeros(achievement.id )}}</span>  {{ achievement.title }}</h2>
+            <p>{{ achievement.description }}</p>
+          </div>
+          } @else {
+          <img src="assets/medal.png" alt="Blocked" class="medal" style="filter: grayscale(100%);">
+
+          <div class="achievement-content">
+            <h2><span class="badge">#{{ fillZeros(achievement.id )}}</span>  {{ achievement.title }}</h2>
+            <p>{{ achievement.description }}</p>
+          </div>
+          }
+      </div>
+    }
+  </div>
+</div>

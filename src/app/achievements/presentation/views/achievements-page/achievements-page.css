@@ -1,0 +1,43 @@
+
+.achievements-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.achievements-page h1{
+  text-align: center;
+}
+
+.achievement-info{
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  color: black;
+  justify-content: space-between;
+}
+
+.achievements-list{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.achievement-card{
+  display: flex;
+  border: #090909 solid 2px;
+  padding: 20px;
+  background-color: #E27012;
+  color: white;
+}
+
+.medal{
+  width: 100px;
+  height: 100%;
+  object-fit: contain;
+}
+
+.achievement-content{
+  flex: 1;
+}
