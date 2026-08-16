@@ -37,5 +37,10 @@
     "weight": "Peso",
     "not-captured": "No Capturado",
     "go-back": "Volver"
+  },
+  "achievements": {
+    "title": "Tus Logros",
+    "total": "Total Logros: ",
+    "unlocked": "Logros Desbloqueados: "
   }
 }
