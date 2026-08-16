@@ -21,6 +21,7 @@
 
   @if (phase() === 'waiting') {
     <div class="waiting">
+      <img src="assets/waiting.jpg" alt="waiting image">
       <p class="waiting-label">{{ 'capture.wait-for-next' | translate }}</p>
     </div>
   } @else if (phase() === 'preview') {

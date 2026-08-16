@@ -3162,7 +3162,7 @@
     }
   ],
   "allowance": {
-    "remainingCaptures": 5,
+    "remainingCaptures": 0,
     "resetsAt": "2026-08-18T00:00:00Z"
   },
   "roulette": {
