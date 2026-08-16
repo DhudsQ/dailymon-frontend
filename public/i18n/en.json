@@ -37,6 +37,11 @@
     "weight": "Weight",
     "not-captured": "Not Captured",
     "go-back": "Go Back"
+  },
+  "achievements": {
+    "title": "Your Achievements",
+    "total": "Total Achievements: ",
+    "unlocked": "Unlocked Achievements: "
   }
 }
 

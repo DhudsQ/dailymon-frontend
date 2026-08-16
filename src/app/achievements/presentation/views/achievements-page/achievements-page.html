@@ -1,9 +1,9 @@
 
 <div class="achievements-page">
-  <h1>Your Achievements</h1>
+  <h1>{{ 'achievements.title'|translate }}</h1>
   <div class="achievement-info">
-    <p>Total Achievements: {{ store.achievementsCount() }}</p>
-    <p>Unlocked Achievements: {{ store.unlockedCount() }}</p>
+    <p>{{ 'achievements.total' | translate }}: {{ store.achievementsCount() }}</p>
+    <p>{{ 'achievements.unlocked' |translate }}: {{ store.unlockedCount() }}</p>
   </div>
   <div class="achievements-list">
     @for(achievement of achievements(); track achievement.id){
