@@ -26,12 +26,20 @@ export class CapturePage {
       const allowance = this.store.allowance();
       if (!allowance) return;
 
-      if (allowance.remainingCaptures <= 0 && this.phase() === 'preview') {
-        this.phase.set('waiting');
-      } else if (allowance.remainingCaptures > 0 && this.phase() === 'waiting') {
+      if (allowance.remainingCaptures <= 0) {
+        if (this.phase() !== 'waiting') {
+          this.phase.set('waiting');
+        }
+        return;
+      }
+
+      if (this.phase() === 'waiting') {
         this.silhouette.set(null);
-        this.store.startRoulette();
         this.phase.set('preview');
+      }
+
+      if (!this.store.roulette() && !this.store.loading()) {
+        this.store.startRoulette();
       }
     });
 
